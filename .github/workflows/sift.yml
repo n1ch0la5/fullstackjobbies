@@ -1,13 +1,11 @@
 name: Daily sift
 
 on:
-  # GitHub runs schedules in UTC and often starts them late (an hour or more when busy),
-  # so these are set a little before the time we want. Off the hour on purpose: that's
-  # when everyone else's schedules pile up. New York times below are winter (EST);
-  # in summer they land an hour later.
+  # Once a day, so there's at most one Netlify deploy a day (a deploy only happens when the
+  # job list changed). GitHub runs schedules in UTC and often starts them hours late; in
+  # practice this lands around midday to mid-afternoon New York time.
   schedule:
-    - cron: "53 10 * * *" # ~6am New York: fresh jobs for the morning
-    - cron: "53 20 * * *" # ~4pm New York: catches jobs posted during the US workday
+    - cron: "53 10 * * *"
   workflow_dispatch: {}   # "Run workflow" button in the Actions tab
 
 permissions:
