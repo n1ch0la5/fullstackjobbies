@@ -746,8 +746,9 @@
       "slug": "kraken",
       "name": "Kraken",
       "seeded": "2026-11-06",
-      "fails": 2,
-      "nameChecked": true
+      "fails": 3,
+      "nameChecked": true,
+      "disabled": true
     },
     {
       "ats": "lever",
@@ -2049,6 +2050,46 @@
       "slug": "bonfireanalytics",
       "name": "Bonfireanalytics",
       "discovered": "2026-11-14",
+      "nameChecked": true,
+      "fails": 0
+    },
+    {
+      "ats": "ashby",
+      "slug": "prowork.ai",
+      "name": "Prowork AI",
+      "discovered": "2026-12-02",
+      "nameChecked": true,
+      "fails": 0
+    },
+    {
+      "ats": "workable",
+      "slug": "polaron",
+      "name": "Polaron",
+      "discovered": "2026-12-02",
+      "nameChecked": true,
+      "fails": 0
+    },
+    {
+      "ats": "lever",
+      "slug": "provectus",
+      "name": "Provectus",
+      "discovered": "2026-12-02",
+      "nameChecked": true,
+      "fails": 0
+    },
+    {
+      "ats": "lever",
+      "slug": "cx2",
+      "name": "Cx2",
+      "discovered": "2026-12-02",
+      "nameChecked": true,
+      "fails": 0
+    },
+    {
+      "ats": "ashby",
+      "slug": "workwhilejobs",
+      "name": "Workwhile",
+      "discovered": "2026-12-02",
       "nameChecked": true,
       "fails": 0
     }
