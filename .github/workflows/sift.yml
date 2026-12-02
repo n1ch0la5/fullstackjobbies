@@ -1,22 +1,42 @@
 name: Daily sift
 
 on:
-  # Once a day, so there's at most one Netlify deploy a day (a deploy only happens when the
-  # job list changed). GitHub runs schedules in UTC and often starts them hours late; in
-  # practice this lands around midday to mid-afternoon New York time.
+  # The sift runs once a day, so there's at most one Netlify deploy a day.
+  # The on-time start comes from Netlify (netlify/functions/start-sift.mjs, 6am New York),
+  # which uses workflow_dispatch. This GitHub schedule is only a fallback: GitHub often starts
+  # it hours late, and it skips itself when the Netlify-started run already worked today.
   schedule:
-    - cron: "53 10 * * *"
-  workflow_dispatch: {}   # "Run workflow" button in the Actions tab
+    - cron: "53 13 * * *"
+  workflow_dispatch: {}   # Netlify's daily start, and the "Run workflow" button in the Actions tab
 
 permissions:
   contents: write
+  actions: read  # to see whether today's sift already ran
 
 concurrency:
   group: sift
   cancel-in-progress: false
 
 jobs:
+  # The GitHub schedule is a fallback: it stands down when Netlify's 6am start already worked.
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.today.outputs.skip }}
+    steps:
+      - name: Did today's sift already run?
+        id: today
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          done=$(gh run list -R "$GITHUB_REPOSITORY" --workflow sift.yml --event workflow_dispatch \
+            --created ">=$(date -u +%F)" --status success --json databaseId -q length)
+          if [ "${done:-0}" -gt 0 ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Already sifted today."; fi
+
   sift:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
