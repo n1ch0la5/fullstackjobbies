@@ -1,7 +1,59 @@
 {
-  "updatedAt": "2026-12-02T08:20:04.509Z",
-  "count": 211,
+  "updatedAt": "2026-12-03T11:02:06.985Z",
+  "count": 216,
   "jobs": [
+    {
+      "id": "gh:grafanalabs:6261013004",
+      "company": "Grafana Labs",
+      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | NASA | Remote",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6261013004",
+      "location": "United States (Remote)",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 167000,
+        "max": 209000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "typescript",
+        "kubernetes",
+        "golang"
+      ],
+      "rounds": null,
+      "interviewStyles": [
+        "pairing"
+      ],
+      "redFlags": [],
+      "rating": {
+        "level": 5,
+        "name": "Rocket ship",
+        "emoji": "🚀",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 clear salary range",
+          "+0.75 humane interviews",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-11-13T06:38:25-05:00",
+      "firstSeen": "2026-12-03",
+      "reports": null,
+      "employerStated": null,
+      "slug": "grafana-labs-senior-full-stack-engineer-experimentation-product-analytics-dbvthv",
+      "featuredUntil": null
+    },
     {
       "id": "gh:twilio:8393931",
       "company": "Twilio",
@@ -1248,6 +1300,254 @@
       "reports": null,
       "employerStated": null,
       "slug": "figma-software-engineer-full-stack-u81l0o",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:grafanalabs:6256074004",
+      "company": "Grafana Labs",
+      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | UK | Remote",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256074004",
+      "location": "United Kingdom (Remote)",
+      "where": {
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 118000,
+        "max": 118000,
+        "currency": "GBP",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "typescript",
+        "kubernetes",
+        "golang"
+      ],
+      "rounds": null,
+      "interviewStyles": [
+        "pairing"
+      ],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+0.75 fair pay",
+          "+0.25 clear salary range",
+          "+0.75 humane interviews",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-11-12T10:42:10-05:00",
+      "firstSeen": "2026-12-03",
+      "reports": null,
+      "employerStated": null,
+      "slug": "grafana-labs-senior-full-stack-engineer-experimentation-product-analytics-5louh8",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:grafanalabs:6256077004",
+      "company": "Grafana Labs",
+      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | Spain | Remote",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256077004",
+      "location": "Spain (Remote)",
+      "where": {
+        "countries": [
+          "ES"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 107000,
+        "max": 107000,
+        "currency": "EUR",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "typescript",
+        "kubernetes",
+        "golang"
+      ],
+      "rounds": null,
+      "interviewStyles": [
+        "pairing"
+      ],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+0.25 okay pay",
+          "+0.25 clear salary range",
+          "+0.75 humane interviews",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-11-12T10:43:26-05:00",
+      "firstSeen": "2026-12-03",
+      "reports": null,
+      "employerStated": null,
+      "slug": "grafana-labs-senior-full-stack-engineer-experimentation-product-analytics-qzas1r",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:grafanalabs:6256075004",
+      "company": "Grafana Labs",
+      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | Germany | Remote",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256075004",
+      "location": "Germany (Remote)",
+      "where": {
+        "countries": [
+          "DE"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 100000,
+        "max": 125000,
+        "currency": "EUR",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "typescript",
+        "kubernetes",
+        "golang"
+      ],
+      "rounds": null,
+      "interviewStyles": [
+        "pairing"
+      ],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+0.75 fair pay",
+          "+0.25 clear salary range",
+          "+0.75 humane interviews",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-11-12T10:44:03-05:00",
+      "firstSeen": "2026-12-03",
+      "reports": null,
+      "employerStated": null,
+      "slug": "grafana-labs-senior-full-stack-engineer-experimentation-product-analytics-kbx8e5",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:reddit:8415139",
+      "company": "Reddit",
+      "title": "Full-Stack Software Engineer, Signals",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
+      "location": "Remote - United States",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 190800,
+        "max": 190800,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 clear salary range",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-12-02T19:45:26-05:00",
+      "firstSeen": "2026-12-03",
+      "reports": null,
+      "employerStated": null,
+      "slug": "reddit-full-stack-software-engineer-signals-mojptf",
+      "featuredUntil": null
+    },
+    {
+      "id": "hn:50735998",
+      "company": "Marker Learning",
+      "title": "Senior Full-Stack Engineer (Frontend-Leaning)",
+      "url": "https://news.ycombinator.com/item?id=50735998",
+      "location": "Remote, US only",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 180000,
+        "max": 220000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "next.js",
+        "typescript"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 clear salary range",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "hn",
+      "postedAt": "2026-12-02T20:53:48.000Z",
+      "firstSeen": "2026-12-03",
+      "reports": null,
+      "employerStated": null,
+      "slug": "marker-learning-senior-full-stack-engineer-frontend-leaning-hpavl7",
       "featuredUntil": null
     },
     {
@@ -3285,11 +3585,11 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:spacex:8701392002",
+      "id": "gh:spacex:8675232002",
       "company": "SpaceX",
       "title": "Full Stack Engineer (Application Software)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8701392002?gh_jid=8701392002",
-      "location": "Redmond, WA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002",
+      "location": "Palo Alto, CA",
       "where": {
         "countries": [
           "US"
@@ -3301,8 +3601,8 @@
       "remote": null,
       "workStyle": null,
       "salary": {
-        "min": 125000,
-        "max": 125000,
+        "min": 135000,
+        "max": 135000,
         "currency": "USD",
         "interval": "year"
       },
@@ -3334,11 +3634,11 @@
         ]
       },
       "source": "greenhouse",
-      "postedAt": "2026-08-12T15:02:26-04:00",
+      "postedAt": "2026-08-03T19:11:57-04:00",
       "firstSeen": "2026-11-06",
       "reports": null,
       "employerStated": null,
-      "slug": "spacex-full-stack-engineer-application-software-sa2bbm",
+      "slug": "spacex-full-stack-engineer-application-software-m7ooid",
       "featuredUntil": null
     },
     {
@@ -3399,11 +3699,11 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:spacex:8675232002",
+      "id": "gh:spacex:8701392002",
       "company": "SpaceX",
       "title": "Full Stack Engineer (Application Software)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002",
-      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8701392002?gh_jid=8701392002",
+      "location": "Redmond, WA",
       "where": {
         "countries": [
           "US"
@@ -3415,8 +3715,8 @@
       "remote": null,
       "workStyle": null,
       "salary": {
-        "min": 135000,
-        "max": 135000,
+        "min": 125000,
+        "max": 125000,
         "currency": "USD",
         "interval": "year"
       },
@@ -3448,11 +3748,11 @@
         ]
       },
       "source": "greenhouse",
-      "postedAt": "2026-08-03T19:11:57-04:00",
+      "postedAt": "2026-08-12T15:02:26-04:00",
       "firstSeen": "2026-11-06",
       "reports": null,
       "employerStated": null,
-      "slug": "spacex-full-stack-engineer-application-software-m7ooid",
+      "slug": "spacex-full-stack-engineer-application-software-sa2bbm",
       "featuredUntil": null
     },
     {
@@ -5455,50 +5755,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:peloton:8304700",
-      "company": "Peloton",
-      "title": "Sr. AI Engineer (Full Stack)",
-      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8304700",
-      "location": "New York, New York",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 160600,
-        "max": 160600,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 clear salary range",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-11-02T17:22:40-05:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "peloton-sr-ai-engineer-full-stack-whtyjb",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:grafanalabs:6223924004",
       "company": "Grafana Labs",
       "title": "Senior Fullstack Engineer - Grafana Data Source Plugins | USA | Remote",
@@ -6336,62 +6592,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:databricks:7898766002",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Fullstack",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7898766002",
-      "location": "Mountain View, California; San Francisco, California",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 166000,
-        "max": 166000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "python",
-        "java",
-        "aws",
-        "gcp",
-        "azure",
-        "kubernetes",
-        "docker",
-        "golang"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 clear salary range",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2025-03-06T17:58:22-05:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "databricks-senior-software-engineer-fullstack-e4ivwb",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:databricks:5445641002",
       "company": "Databricks",
       "title": "Senior Software Engineer - Fullstack",
@@ -6510,6 +6710,62 @@
       "featuredUntil": null
     },
     {
+      "id": "gh:databricks:7898766002",
+      "company": "Databricks",
+      "title": "Senior Software Engineer - Fullstack",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7898766002",
+      "location": "Mountain View, California; San Francisco, California",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 166000,
+        "max": 166000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "angular",
+        "javascript",
+        "python",
+        "java",
+        "aws",
+        "gcp",
+        "azure",
+        "kubernetes",
+        "docker",
+        "golang"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 clear salary range",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2025-03-06T17:58:22-05:00",
+      "firstSeen": "2026-11-06",
+      "reports": null,
+      "employerStated": null,
+      "slug": "databricks-senior-software-engineer-fullstack-e4ivwb",
+      "featuredUntil": null
+    },
+    {
       "id": "gh:scaleai:4713608005",
       "company": "Scale AI",
       "title": "Staff Software Engineer, Full Stack - Gen AI ",
@@ -6558,6 +6814,57 @@
       "reports": null,
       "employerStated": null,
       "slug": "scale-ai-staff-software-engineer-full-stack-gen-ai-8zex16",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:affirm:8162558003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Fullstack (Account Management)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8162558003",
+      "location": "Remote Canada",
+      "where": {
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 181000,
+        "max": 241000,
+        "currency": "CAD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "vue",
+        "python",
+        "kotlin",
+        "mysql",
+        "aws",
+        "kubernetes"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-11-05T11:30:14-05:00",
+      "firstSeen": "2026-11-06",
+      "reports": null,
+      "employerStated": null,
+      "slug": "affirm-staff-software-engineer-fullstack-account-management-bol5bv",
       "featuredUntil": null
     },
     {
@@ -6610,57 +6917,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-staff-software-engineer-fullstack-account-management-umdbq1",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:affirm:8162558003",
-      "company": "Affirm",
-      "title": "Staff Software Engineer, Fullstack (Account Management)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8162558003",
-      "location": "Remote Canada",
-      "where": {
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 181000,
-        "max": 241000,
-        "currency": "CAD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "vue",
-        "python",
-        "kotlin",
-        "mysql",
-        "aws",
-        "kubernetes"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-11-05T11:30:14-05:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-staff-software-engineer-fullstack-account-management-bol5bv",
       "featuredUntil": null
     },
     {
@@ -7439,6 +7695,58 @@
       "featuredUntil": null
     },
     {
+      "id": "hn:50732742",
+      "company": "https://huq.io/",
+      "title": "Senior Full Stack Engineer",
+      "url": "https://news.ycombinator.com/item?id=50732742",
+      "location": "",
+      "where": {
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 80000,
+        "max": 80000,
+        "currency": "GBP",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "next.js",
+        "typescript",
+        "python",
+        "fastapi",
+        "graphql",
+        "gcp"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 3,
+        "name": "Meh",
+        "emoji": "😐",
+        "reasons": [
+          "+0.25 okay pay",
+          "+0.25 clear salary range",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "hn",
+      "postedAt": "2026-12-02T17:53:03.000Z",
+      "firstSeen": "2026-12-03",
+      "reports": null,
+      "employerStated": null,
+      "slug": "https-huq-io-senior-full-stack-engineer-b97qed",
+      "featuredUntil": null
+    },
+    {
       "id": "ab:workwhilejobs:e7053c92-1d02-436c-be4d-99bd2470d549",
       "company": "Workwhile",
       "title": "Software Engineer, Fullstack",
@@ -7692,106 +8000,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-senior-software-engineer-fullstack-international-accelerator-35e2xi",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:grafanalabs:6228094004",
-      "company": "Grafana Labs",
-      "title": "Senior Full-Stack Engineer - Grafana Analytics| USA | Remote",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6228094004",
-      "location": "United States (Remote)",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 154445,
-        "max": 185334,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "aws",
-        "gcp",
-        "azure"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [
-        "wears many hats"
-      ],
-      "rating": {
-        "level": 3,
-        "name": "Meh",
-        "emoji": "😐",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 clear salary range",
-          "-0.5 1 red flag(s)"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-10-19T14:29:45-04:00",
-      "firstSeen": "2026-11-25",
-      "reports": null,
-      "employerStated": null,
-      "slug": "grafana-labs-senior-full-stack-engineer-grafana-analytics-usa-remote-6o4a6j",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:grafanalabs:6228516004",
-      "company": "Grafana Labs",
-      "title": "Senior Full-Stack Engineer - Grafana Analytics | Canada | Remote",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6228516004",
-      "location": "Canada (Remote)",
-      "where": {
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 164490,
-        "max": 197389,
-        "currency": "CAD",
-        "interval": "year"
-      },
-      "stack": [
-        "aws",
-        "gcp",
-        "azure"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [
-        "wears many hats"
-      ],
-      "rating": {
-        "level": 3,
-        "name": "Meh",
-        "emoji": "😐",
-        "reasons": [
-          "+0.75 fair pay",
-          "+0.25 clear salary range",
-          "-0.5 1 red flag(s)"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-10-19T14:31:08-04:00",
-      "firstSeen": "2026-11-25",
-      "reports": null,
-      "employerStated": null,
-      "slug": "grafana-labs-senior-full-stack-engineer-grafana-analytics-canada-remote-wtmk8o",
       "featuredUntil": null
     },
     {
@@ -10046,37 +10254,35 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:proton:5049658101",
-      "company": "Proton",
-      "title": "Senior Product Engineer (Full-Stack)",
-      "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5049658101",
-      "location": "Paris, France",
+      "id": "rok:1138442",
+      "company": "Ontrac Solutions",
+      "title": "Senior Full Stack Software Engineer â Java & GCP",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
+      "location": "Remote (US Only)",
       "where": {
         "countries": [
-          "FR"
+          "US"
         ],
         "regions": [],
         "anywhere": false
       },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
+      "via": {
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442"
+      },
+      "remote": true,
+      "workStyle": "remote",
       "salary": {
-        "min": 54000,
-        "max": 106000,
-        "currency": "EUR",
+        "min": 960,
+        "max": 1200,
+        "currency": "USD",
         "interval": "year"
       },
       "stack": [
-        "react",
         "typescript",
-        "javascript",
-        "node",
-        "python",
-        "rust",
         "java",
-        "php",
-        "golang"
+        "spring",
+        "gcp"
       ],
       "rounds": null,
       "interviewStyles": [],
@@ -10086,16 +10292,17 @@
         "name": "Bit whiffy",
         "emoji": "🤢",
         "reasons": [
-          "-0.5 suspiciously wide range",
+          "-0.5 low pay",
+          "+0.25 clear salary range",
           "+0.25 no red flags"
         ]
       },
-      "source": "greenhouse",
-      "postedAt": "2026-11-26T14:35:05-05:00",
-      "firstSeen": "2026-11-26",
+      "source": "remoteok",
+      "postedAt": "2026-12-02T05:00:59+00:00",
+      "firstSeen": "2026-12-03",
       "reports": null,
       "employerStated": null,
-      "slug": "proton-senior-product-engineer-full-stack-851pbl",
+      "slug": "ontrac-solutions-senior-full-stack-software-engineer-a-java-and-gcp-4d9he0",
       "featuredUntil": null
     },
     {
@@ -10149,6 +10356,59 @@
       "reports": null,
       "employerStated": null,
       "slug": "proton-senior-product-engineer-full-stack-c29dam",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:proton:5049658101",
+      "company": "Proton",
+      "title": "Senior Product Engineer (Full-Stack)",
+      "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5049658101",
+      "location": "Paris, France",
+      "where": {
+        "countries": [
+          "FR"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 54000,
+        "max": 106000,
+        "currency": "EUR",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "typescript",
+        "javascript",
+        "node",
+        "python",
+        "rust",
+        "java",
+        "php",
+        "golang"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 2,
+        "name": "Bit whiffy",
+        "emoji": "🤢",
+        "reasons": [
+          "-0.5 suspiciously wide range",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-11-26T14:35:05-05:00",
+      "firstSeen": "2026-11-26",
+      "reports": null,
+      "employerStated": null,
+      "slug": "proton-senior-product-engineer-full-stack-851pbl",
       "featuredUntil": null
     },
     {
