@@ -2092,6 +2092,14 @@
       "discovered": "2026-12-02",
       "nameChecked": true,
       "fails": 0
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "lettrlabs",
+      "name": "LettrLabs",
+      "discovered": "2026-12-05",
+      "nameChecked": true,
+      "fails": 0
     }
   ]
 }
