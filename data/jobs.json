@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T11:02:13.956Z",
-  "count": 213,
+  "updatedAt": "2026-12-07T11:01:57.979Z",
+  "count": 211,
   "jobs": [
     {
       "id": "gh:twilio:8393931",
@@ -3528,6 +3528,63 @@
       "featuredUntil": null
     },
     {
+      "id": "gh:spacex:8675232002",
+      "company": "SpaceX",
+      "title": "Full Stack Engineer (Application Software)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002",
+      "location": "Palo Alto, CA",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 135000,
+        "max": 135000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "angular",
+        "javascript",
+        "python",
+        "java",
+        "c#",
+        ".net",
+        "kubernetes",
+        "docker",
+        "terraform",
+        "golang"
+      ],
+      "rounds": 1,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+0.75 fair pay",
+          "+0.25 clear salary range",
+          "+0.5 1 round",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-08-03T19:11:57-04:00",
+      "firstSeen": "2026-11-06",
+      "reports": null,
+      "employerStated": null,
+      "slug": "spacex-full-stack-engineer-application-software-m7ooid",
+      "featuredUntil": null
+    },
+    {
       "id": "gh:spacex:8681166002",
       "company": "SpaceX",
       "title": "Full Stack Engineer (Application Software)",
@@ -3639,63 +3696,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "spacex-full-stack-engineer-application-software-sa2bbm",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:spacex:8675232002",
-      "company": "SpaceX",
-      "title": "Full Stack Engineer (Application Software)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002",
-      "location": "Palo Alto, CA",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 135000,
-        "max": 135000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "python",
-        "java",
-        "c#",
-        ".net",
-        "kubernetes",
-        "docker",
-        "terraform",
-        "golang"
-      ],
-      "rounds": 1,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+0.75 fair pay",
-          "+0.25 clear salary range",
-          "+0.5 1 round",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-08-03T19:11:57-04:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "spacex-full-stack-engineer-application-software-m7ooid",
       "featuredUntil": null
     },
     {
@@ -4402,54 +4402,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:mattermost:5405811008",
-      "company": "Mattermost",
-      "title": "Staff Full Stack Engineer",
-      "url": "https://job-boards.greenhouse.io/mattermost/jobs/5405811008",
-      "location": "United States",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 172724,
-        "max": 227135,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "typescript",
-        "redis",
-        "golang"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-08-26T14:39:47-04:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "mattermost-staff-full-stack-engineer-xw8oxo",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:mattermost:5405812008",
       "company": "Mattermost",
       "title": "Staff Full Stack Engineer",
@@ -4499,59 +4451,10 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:mattermost:5383421008",
+      "id": "gh:mattermost:5405811008",
       "company": "Mattermost",
-      "title": "Senior Full Stack Engineer",
-      "url": "https://job-boards.greenhouse.io/mattermost/jobs/5383421008",
-      "location": "Ontario, Canada; Toronto, Ontario, Canada",
-      "where": {
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 162591,
-        "max": 195000,
-        "currency": "CAD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "typescript",
-        "redis",
-        "golang"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+0.75 fair pay",
-          "+0.25 clear salary range",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-08-07T16:08:42-04:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "mattermost-senior-full-stack-engineer-7pb2ki",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:mattermost:5379251008",
-      "company": "Mattermost",
-      "title": "Senior Full Stack Engineer",
-      "url": "https://job-boards.greenhouse.io/mattermost/jobs/5379251008",
+      "title": "Staff Full Stack Engineer",
+      "url": "https://job-boards.greenhouse.io/mattermost/jobs/5405811008",
       "location": "United States",
       "where": {
         "countries": [
@@ -4564,8 +4467,8 @@
       "remote": null,
       "workStyle": null,
       "salary": {
-        "min": 142723,
-        "max": 172723,
+        "min": 172724,
+        "max": 227135,
         "currency": "USD",
         "interval": "year"
       },
@@ -4584,16 +4487,15 @@
         "emoji": "💯",
         "reasons": [
           "+1.25 strong pay",
-          "+0.25 clear salary range",
           "+0.25 no red flags"
         ]
       },
       "source": "greenhouse",
-      "postedAt": "2026-08-07T14:24:44-04:00",
+      "postedAt": "2026-08-26T14:39:47-04:00",
       "firstSeen": "2026-11-06",
       "reports": null,
       "employerStated": null,
-      "slug": "mattermost-senior-full-stack-engineer-0emmzc",
+      "slug": "mattermost-staff-full-stack-engineer-xw8oxo",
       "featuredUntil": null
     },
     {
@@ -6442,11 +6344,11 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:databricks:5445641002",
+      "id": "gh:databricks:6544403002",
       "company": "Databricks",
       "title": "Senior Software Engineer - Fullstack",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5445641002",
-      "location": "Mountain View, California; San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544403002",
+      "location": "Seattle, Washington",
       "where": {
         "countries": [
           "US"
@@ -6458,8 +6360,8 @@
       "remote": null,
       "workStyle": null,
       "salary": {
-        "min": 166000,
-        "max": 166000,
+        "min": 157700,
+        "max": 157700,
         "currency": "USD",
         "interval": "year"
       },
@@ -6493,11 +6395,11 @@
         ]
       },
       "source": "greenhouse",
-      "postedAt": "2022-02-28T15:09:37-05:00",
+      "postedAt": "2022-12-20T18:20:50-05:00",
       "firstSeen": "2026-11-06",
       "reports": null,
       "employerStated": null,
-      "slug": "databricks-senior-software-engineer-fullstack-p12m2v",
+      "slug": "databricks-senior-software-engineer-fullstack-0pruj0",
       "featuredUntil": null
     },
     {
@@ -6557,11 +6459,11 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:databricks:6544403002",
+      "id": "gh:databricks:5445641002",
       "company": "Databricks",
       "title": "Senior Software Engineer - Fullstack",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544403002",
-      "location": "Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5445641002",
+      "location": "Mountain View, California; San Francisco, California",
       "where": {
         "countries": [
           "US"
@@ -6573,8 +6475,8 @@
       "remote": null,
       "workStyle": null,
       "salary": {
-        "min": 157700,
-        "max": 157700,
+        "min": 166000,
+        "max": 166000,
         "currency": "USD",
         "interval": "year"
       },
@@ -6608,11 +6510,11 @@
         ]
       },
       "source": "greenhouse",
-      "postedAt": "2022-12-20T18:20:50-05:00",
+      "postedAt": "2022-02-28T15:09:37-05:00",
       "firstSeen": "2026-11-06",
       "reports": null,
       "employerStated": null,
-      "slug": "databricks-senior-software-engineer-fullstack-0pruj0",
+      "slug": "databricks-senior-software-engineer-fullstack-p12m2v",
       "featuredUntil": null
     },
     {
@@ -7510,8 +7412,8 @@
         "anywhere": false
       },
       "via": null,
-      "remote": null,
-      "workStyle": null,
+      "remote": true,
+      "workStyle": "remote",
       "salary": {
         "min": 80000,
         "max": 80000,
@@ -10008,6 +9910,54 @@
       "featuredUntil": null
     },
     {
+      "id": "gh:elastic:8446124",
+      "company": "Elastic",
+      "title": "Full Stack Engineer II - Observability ",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124",
+      "location": "Portugal",
+      "where": {
+        "countries": [
+          "PT"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 46500,
+        "max": 46500,
+        "currency": "EUR",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "typescript",
+        "node"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 2,
+        "name": "Bit whiffy",
+        "emoji": "🤢",
+        "reasons": [
+          "-0.5 low pay",
+          "+0.25 clear salary range",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-12-04T06:20:32-05:00",
+      "firstSeen": "2026-12-05",
+      "reports": null,
+      "employerStated": null,
+      "slug": "elastic-full-stack-engineer-ii-observability-ldkt8i",
+      "featuredUntil": null
+    },
+    {
       "id": "gh:elastic:8446123",
       "company": "Elastic",
       "title": "Full Stack Engineer II - Observability ",
@@ -10101,54 +10051,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "elastic-full-stack-engineer-ii-observability-60boga",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:elastic:8446124",
-      "company": "Elastic",
-      "title": "Full Stack Engineer II - Observability ",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124",
-      "location": "Portugal",
-      "where": {
-        "countries": [
-          "PT"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 46500,
-        "max": 46500,
-        "currency": "EUR",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "typescript",
-        "node"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 2,
-        "name": "Bit whiffy",
-        "emoji": "🤢",
-        "reasons": [
-          "-0.5 low pay",
-          "+0.25 clear salary range",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-12-04T06:20:32-05:00",
-      "firstSeen": "2026-12-05",
-      "reports": null,
-      "employerStated": null,
-      "slug": "elastic-full-stack-engineer-ii-observability-ldkt8i",
       "featuredUntil": null
     },
     {
