@@ -2100,6 +2100,14 @@
       "discovered": "2026-12-05",
       "nameChecked": true,
       "fails": 0
+    },
+    {
+      "ats": "workable",
+      "slug": "stride-health-1",
+      "name": "Stride Health 1",
+      "discovered": "2026-12-09",
+      "nameChecked": true,
+      "fails": 0
     }
   ]
 }

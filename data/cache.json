@@ -469,29 +469,6 @@
     },
     "firstSeen": "2026-12-04"
   },
-  "hn:50761026": {
-    "hash": "0792e3dd4cf44cd6",
-    "facts": {
-      "salary": null,
-      "stack": [
-        "vue",
-        "python",
-        "ruby",
-        ".net",
-        "postgres",
-        "redis",
-        "aws"
-      ],
-      "remote": true,
-      "workStyle": "remote",
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-12-05"
-  },
   "hn:50779805": {
     "hash": "eff9ef430e11a5d6",
     "facts": {
@@ -545,6 +522,32 @@
       "extractedBy": "rules"
     },
     "firstSeen": "2026-12-08"
+  },
+  "rok:1138728": {
+    "hash": "371021edcc71a3e7",
+    "facts": {
+      "salary": null,
+      "stack": [
+        "react",
+        "angular",
+        "typescript",
+        "node",
+        "java",
+        "spring",
+        "aws",
+        "kubernetes"
+      ],
+      "remote": true,
+      "workStyle": "remote",
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [
+        "\"competitive salary\" with no number"
+      ],
+      "severeFlags": [],
+      "extractedBy": "rules"
+    },
+    "firstSeen": "2026-12-09"
   },
   "gh:gitlab:8922249002": {
     "hash": "f1fd4aa1ab7e206b",
@@ -640,7 +643,7 @@
     "firstSeen": "2026-11-14"
   },
   "ab:linear:d3bc1ced-3ce4-4086-a050-555055dbb1ff": {
-    "hash": "f8b14187501305f4",
+    "hash": "40ed0df1b2f5435a",
     "facts": {
       "salary": null,
       "stack": [
@@ -653,6 +656,7 @@
         "graphql"
       ],
       "remote": true,
+      "workStyle": "remote",
       "rounds": null,
       "interviewStyles": [],
       "redFlags": [
@@ -664,7 +668,7 @@
     "firstSeen": "2026-11-06"
   },
   "ab:linear:cd5ae036-0223-427a-b038-ba16ef9dcb32": {
-    "hash": "eb49c864b259fe6d",
+    "hash": "70ad2e217055bd94",
     "facts": {
       "salary": null,
       "stack": [
@@ -676,6 +680,7 @@
         "graphql"
       ],
       "remote": true,
+      "workStyle": "remote",
       "rounds": null,
       "interviewStyles": [],
       "redFlags": [
@@ -834,37 +839,6 @@
       "workStyle": "remote",
       "rounds": null,
       "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-06"
-  },
-  "ab:iceye:8d27f213-6661-450f-a7be-7d5d461c7a59": {
-    "hash": "bae7d4661272a623",
-    "facts": {
-      "salary": null,
-      "stack": [
-        "react",
-        "vue",
-        "angular",
-        "typescript",
-        "node",
-        "python",
-        "fastapi",
-        "java",
-        "kotlin",
-        "kubernetes",
-        "docker",
-        "terraform",
-        "golang"
-      ],
-      "remote": true,
-      "workStyle": "remote",
-      "rounds": null,
-      "interviewStyles": [
-        "pairing"
-      ],
       "redFlags": [],
       "severeFlags": [],
       "extractedBy": "rules"
@@ -1132,7 +1106,7 @@
     "firstSeen": "2026-12-04"
   },
   "gh:twilio:8393931": {
-    "hash": "4e67c5bd56ed882e",
+    "hash": "15e1b9b7b4219a5b",
     "facts": {
       "salary": {
         "min": 175120,
@@ -1271,6 +1245,30 @@
     },
     "firstSeen": "2026-11-06"
   },
+  "gh:elastic:8446123": {
+    "hash": "9767e1abac329499",
+    "facts": {
+      "salary": {
+        "min": 50900,
+        "max": 50900,
+        "currency": "EUR",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "typescript",
+        "node"
+      ],
+      "remote": null,
+      "workStyle": null,
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "severeFlags": [],
+      "extractedBy": "rules"
+    },
+    "firstSeen": "2026-12-05"
+  },
   "gh:elastic:8446124": {
     "hash": "c35647cb505e9c2d",
     "facts": {
@@ -1301,30 +1299,6 @@
       "salary": {
         "min": 55800,
         "max": 55800,
-        "currency": "EUR",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "typescript",
-        "node"
-      ],
-      "remote": null,
-      "workStyle": null,
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-12-05"
-  },
-  "gh:elastic:8446123": {
-    "hash": "9767e1abac329499",
-    "facts": {
-      "salary": {
-        "min": 50900,
-        "max": 50900,
         "currency": "EUR",
         "interval": "year"
       },
@@ -1783,6 +1757,29 @@
     },
     "firstSeen": "2026-11-06"
   },
+  "gh:affirm:7799329003": {
+    "hash": "c096aa663f7104a6",
+    "facts": {
+      "salary": {
+        "min": 113000,
+        "max": 161000,
+        "currency": "GBP",
+        "interval": "year"
+      },
+      "stack": [
+        "python"
+      ],
+      "remote": true,
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [
+        "fast-paced"
+      ],
+      "severeFlags": [],
+      "extractedBy": "rules"
+    },
+    "firstSeen": "2026-11-06"
+  },
   "gh:affirm:8003170003": {
     "hash": "96bdf19a4f942107",
     "facts": {
@@ -1801,28 +1798,6 @@
       "redFlags": [
         "fast-paced"
       ],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-06"
-  },
-  "gh:affirm:8011130003": {
-    "hash": "f208948839d01a86",
-    "facts": {
-      "salary": {
-        "min": 185000,
-        "max": 245000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "python"
-      ],
-      "remote": true,
-      "workStyle": "remote",
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
       "severeFlags": [],
       "extractedBy": "rules"
     },
@@ -1849,24 +1824,23 @@
     },
     "firstSeen": "2026-11-06"
   },
-  "gh:affirm:7799329003": {
-    "hash": "c096aa663f7104a6",
+  "gh:affirm:8011130003": {
+    "hash": "f208948839d01a86",
     "facts": {
       "salary": {
-        "min": 113000,
-        "max": 161000,
-        "currency": "GBP",
+        "min": 185000,
+        "max": 245000,
+        "currency": "USD",
         "interval": "year"
       },
       "stack": [
         "python"
       ],
       "remote": true,
+      "workStyle": "remote",
       "rounds": null,
       "interviewStyles": [],
-      "redFlags": [
-        "fast-paced"
-      ],
+      "redFlags": [],
       "severeFlags": [],
       "extractedBy": "rules"
     },
@@ -2098,30 +2072,6 @@
     },
     "firstSeen": "2026-12-02"
   },
-  "gh:affirm:8017342003": {
-    "hash": "1455fa3241ad60ef",
-    "facts": {
-      "salary": {
-        "min": 101000,
-        "max": 151000,
-        "currency": "CAD",
-        "interval": "year"
-      },
-      "stack": [
-        "typescript",
-        "javascript",
-        "python",
-        "kotlin"
-      ],
-      "remote": true,
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-06"
-  },
   "gh:affirm:8017340003": {
     "hash": "ae37b053ea99d527",
     "facts": {
@@ -2146,17 +2096,18 @@
     },
     "firstSeen": "2026-11-06"
   },
-  "gh:affirm:8016868003": {
-    "hash": "ccd3c567c6893a4f",
+  "gh:affirm:8017342003": {
+    "hash": "1455fa3241ad60ef",
     "facts": {
       "salary": {
-        "min": 133000,
-        "max": 183000,
+        "min": 101000,
+        "max": 151000,
         "currency": "CAD",
         "interval": "year"
       },
       "stack": [
-        "react",
+        "typescript",
+        "javascript",
         "python",
         "kotlin"
       ],
@@ -2192,13 +2143,36 @@
     },
     "firstSeen": "2026-11-06"
   },
-  "gh:affirm:7819445003": {
-    "hash": "a6a0dd2f002ea942",
+  "gh:affirm:8016868003": {
+    "hash": "ccd3c567c6893a4f",
     "facts": {
       "salary": {
-        "min": 165000,
-        "max": 225000,
-        "currency": "USD",
+        "min": 133000,
+        "max": 183000,
+        "currency": "CAD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "python",
+        "kotlin"
+      ],
+      "remote": true,
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "severeFlags": [],
+      "extractedBy": "rules"
+    },
+    "firstSeen": "2026-11-06"
+  },
+  "gh:affirm:7819447003": {
+    "hash": "108dd9ed75d7e96d",
+    "facts": {
+      "salary": {
+        "min": 133000,
+        "max": 183000,
+        "currency": "CAD",
         "interval": "year"
       },
       "stack": [
@@ -2218,13 +2192,13 @@
     },
     "firstSeen": "2026-11-06"
   },
-  "gh:affirm:7819447003": {
-    "hash": "108dd9ed75d7e96d",
+  "gh:affirm:7819445003": {
+    "hash": "a6a0dd2f002ea942",
     "facts": {
       "salary": {
-        "min": 133000,
-        "max": 183000,
-        "currency": "CAD",
+        "min": 165000,
+        "max": 225000,
+        "currency": "USD",
         "interval": "year"
       },
       "stack": [
@@ -2264,13 +2238,13 @@
     },
     "firstSeen": "2026-11-06"
   },
-  "gh:affirm:8032175003": {
-    "hash": "91bea3f7f08bb860",
+  "gh:affirm:8032173003": {
+    "hash": "b963851f5b10c21b",
     "facts": {
       "salary": {
-        "min": 133000,
-        "max": 183000,
-        "currency": "CAD",
+        "min": 165000,
+        "max": 225000,
+        "currency": "USD",
         "interval": "year"
       },
       "stack": [
@@ -2289,13 +2263,13 @@
     },
     "firstSeen": "2026-11-06"
   },
-  "gh:affirm:8032173003": {
-    "hash": "b963851f5b10c21b",
+  "gh:affirm:8032175003": {
+    "hash": "91bea3f7f08bb860",
     "facts": {
       "salary": {
-        "min": 165000,
-        "max": 225000,
-        "currency": "USD",
+        "min": 133000,
+        "max": 183000,
+        "currency": "CAD",
         "interval": "year"
       },
       "stack": [
@@ -2445,13 +2419,13 @@
     },
     "firstSeen": "2026-11-06"
   },
-  "gh:affirm:8207835003": {
-    "hash": "749dcd874ac6813e",
+  "gh:affirm:8207833003": {
+    "hash": "4000ad92cd4fded6",
     "facts": {
       "salary": {
-        "min": 133000,
-        "max": 183000,
-        "currency": "CAD",
+        "min": 165000,
+        "max": 225000,
+        "currency": "USD",
         "interval": "year"
       },
       "stack": [
@@ -2470,13 +2444,13 @@
     },
     "firstSeen": "2026-12-02"
   },
-  "gh:affirm:8207833003": {
-    "hash": "4000ad92cd4fded6",
+  "gh:affirm:8207835003": {
+    "hash": "749dcd874ac6813e",
     "facts": {
       "salary": {
-        "min": 165000,
-        "max": 225000,
-        "currency": "USD",
+        "min": 133000,
+        "max": 183000,
+        "currency": "CAD",
         "interval": "year"
       },
       "stack": [
@@ -2549,34 +2523,6 @@
     },
     "firstSeen": "2026-11-06"
   },
-  "gh:affirm:8216745003": {
-    "hash": "4b359eb5c069d961",
-    "facts": {
-      "salary": {
-        "min": 230000,
-        "max": 290000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "python",
-        "kotlin",
-        "mysql",
-        "aws",
-        "kubernetes",
-        "react native"
-      ],
-      "remote": true,
-      "workStyle": "remote",
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-12-05"
-  },
   "gh:affirm:8216747003": {
     "hash": "5801814fda9d28c5",
     "facts": {
@@ -2605,33 +2551,8 @@
     },
     "firstSeen": "2026-12-05"
   },
-  "gh:affirm:8196749003": {
-    "hash": "dc920faca314e5bd",
-    "facts": {
-      "salary": {
-        "min": 181000,
-        "max": 241000,
-        "currency": "CAD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "vue",
-        "typescript",
-        "javascript"
-      ],
-      "remote": true,
-      "workStyle": "remote",
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-13"
-  },
-  "gh:affirm:8196747003": {
-    "hash": "ed88c114fcf52b0b",
+  "gh:affirm:8216745003": {
+    "hash": "4b359eb5c069d961",
     "facts": {
       "salary": {
         "min": 230000,
@@ -2641,9 +2562,12 @@
       },
       "stack": [
         "react",
-        "vue",
-        "typescript",
-        "javascript"
+        "python",
+        "kotlin",
+        "mysql",
+        "aws",
+        "kubernetes",
+        "react native"
       ],
       "remote": true,
       "workStyle": "remote",
@@ -2653,7 +2577,7 @@
       "severeFlags": [],
       "extractedBy": "rules"
     },
-    "firstSeen": "2026-11-13"
+    "firstSeen": "2026-12-05"
   },
   "gh:scaleai:4751645005": {
     "hash": "3b494eac217dd0cb",
@@ -2846,31 +2770,12 @@
     },
     "firstSeen": "2026-11-12"
   },
-  "gh:databricks:8029679002": {
-    "hash": "dd47a89f19f042b1",
-    "facts": {
-      "salary": null,
-      "stack": [
-        "python",
-        "java",
-        "golang"
-      ],
-      "remote": null,
-      "workStyle": null,
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-06"
-  },
-  "gh:databricks:8099342002": {
-    "hash": "3b4ffeaa925f851d",
+  "gh:databricks:7898766002": {
+    "hash": "1d6614d049cfd896",
     "facts": {
       "salary": {
-        "min": 146200,
-        "max": 146200,
+        "min": 166000,
+        "max": 166000,
         "currency": "USD",
         "interval": "year"
       },
@@ -2878,10 +2783,8 @@
         "react",
         "angular",
         "javascript",
-        "node",
         "python",
         "java",
-        "c#",
         "aws",
         "gcp",
         "azure",
@@ -2931,12 +2834,12 @@
     },
     "firstSeen": "2026-11-06"
   },
-  "gh:databricks:5445641002": {
-    "hash": "57827b344f904ab8",
+  "gh:databricks:8099342002": {
+    "hash": "3b4ffeaa925f851d",
     "facts": {
       "salary": {
-        "min": 166000,
-        "max": 166000,
+        "min": 146200,
+        "max": 146200,
         "currency": "USD",
         "interval": "year"
       },
@@ -2964,8 +2867,27 @@
     },
     "firstSeen": "2026-11-06"
   },
-  "gh:databricks:7898766002": {
-    "hash": "1d6614d049cfd896",
+  "gh:databricks:8029679002": {
+    "hash": "dd47a89f19f042b1",
+    "facts": {
+      "salary": null,
+      "stack": [
+        "python",
+        "java",
+        "golang"
+      ],
+      "remote": null,
+      "workStyle": null,
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "severeFlags": [],
+      "extractedBy": "rules"
+    },
+    "firstSeen": "2026-11-06"
+  },
+  "gh:databricks:5445641002": {
+    "hash": "57827b344f904ab8",
     "facts": {
       "salary": {
         "min": 166000,
@@ -2977,8 +2899,10 @@
         "react",
         "angular",
         "javascript",
+        "node",
         "python",
         "java",
+        "c#",
         "aws",
         "gcp",
         "azure",
@@ -3101,27 +3025,6 @@
     },
     "firstSeen": "2026-11-06"
   },
-  "gh:databricks:8220836002": {
-    "hash": "7b9b77ceeace3477",
-    "facts": {
-      "salary": {
-        "min": 192000,
-        "max": 192000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [],
-      "remote": null,
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [
-        "fast-paced"
-      ],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-06"
-  },
   "gh:databricks:8220840002": {
     "hash": "249802695be1da4f",
     "facts": {
@@ -3139,6 +3042,27 @@
       "rounds": null,
       "interviewStyles": [],
       "redFlags": [],
+      "severeFlags": [],
+      "extractedBy": "rules"
+    },
+    "firstSeen": "2026-11-06"
+  },
+  "gh:databricks:8220836002": {
+    "hash": "7b9b77ceeace3477",
+    "facts": {
+      "salary": {
+        "min": 192000,
+        "max": 192000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [],
+      "remote": null,
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [
+        "fast-paced"
+      ],
       "severeFlags": [],
       "extractedBy": "rules"
     },
@@ -3484,101 +3408,6 @@
     },
     "firstSeen": "2026-11-06"
   },
-  "gh:grafanalabs:6200027004": {
-    "hash": "0160f12906729683",
-    "facts": {
-      "salary": null,
-      "stack": [
-        "aws",
-        "gcp",
-        "azure"
-      ],
-      "remote": true,
-      "workStyle": "remote",
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-12"
-  },
-  "gh:grafanalabs:6200026004": {
-    "hash": "50253336374bfc9f",
-    "facts": {
-      "salary": null,
-      "stack": [
-        "aws",
-        "gcp",
-        "azure"
-      ],
-      "remote": true,
-      "workStyle": "remote",
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-12"
-  },
-  "gh:grafanalabs:6200023004": {
-    "hash": "2f0fa0ca598eb673",
-    "facts": {
-      "salary": null,
-      "stack": [
-        "aws",
-        "gcp",
-        "azure"
-      ],
-      "remote": true,
-      "workStyle": "remote",
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-12"
-  },
-  "gh:grafanalabs:6200025004": {
-    "hash": "6c5053ec6e89341b",
-    "facts": {
-      "salary": null,
-      "stack": [
-        "aws",
-        "gcp",
-        "azure"
-      ],
-      "remote": true,
-      "workStyle": "remote",
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-12"
-  },
-  "gh:grafanalabs:6200028004": {
-    "hash": "84cc4383e1bbc7d4",
-    "facts": {
-      "salary": null,
-      "stack": [
-        "aws",
-        "gcp",
-        "azure"
-      ],
-      "remote": true,
-      "workStyle": "remote",
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-12"
-  },
   "gh:grafanalabs:6226998004": {
     "hash": "681c097d4015b8e0",
     "facts": {
@@ -3728,30 +3557,6 @@
       "extractedBy": "rules"
     },
     "firstSeen": "2026-11-06"
-  },
-  "lv:spotify:9899871a-4307-4367-9f74-039569d7a650": {
-    "hash": "a09afb1d2c03b2c9",
-    "facts": {
-      "salary": {
-        "min": 132948,
-        "max": 189927,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "typescript",
-        "java"
-      ],
-      "remote": true,
-      "workStyle": "remote",
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-19"
   },
   "lv:spotify:1692fccc-29f4-4525-a683-b004c2ec62b9": {
     "hash": "e16a514a2f1fb104",
@@ -3966,28 +3771,6 @@
       "stack": [
         "react",
         "typescript"
-      ],
-      "remote": true,
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-06"
-  },
-  "ab:openai:5ebd5f66-75db-4a96-8d39-babc14f1c582": {
-    "hash": "a74790f0efc5307e",
-    "facts": {
-      "salary": {
-        "min": 255000,
-        "max": 405000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "typescript",
-        "rust"
       ],
       "remote": true,
       "rounds": null,
@@ -6040,10 +5823,15 @@
     },
     "firstSeen": "2026-11-06"
   },
-  "gh:proton:5044422101": {
-    "hash": "476afc378628242d",
+  "gh:proton:5044428101": {
+    "hash": "86916d900955bed5",
     "facts": {
-      "salary": null,
+      "salary": {
+        "min": 37000,
+        "max": 68000,
+        "currency": "EUR",
+        "interval": "year"
+      },
       "stack": [
         "react",
         "typescript",
@@ -6090,15 +5878,10 @@
     },
     "firstSeen": "2026-11-25"
   },
-  "gh:proton:5044428101": {
-    "hash": "86916d900955bed5",
+  "gh:proton:5044422101": {
+    "hash": "476afc378628242d",
     "facts": {
-      "salary": {
-        "min": 37000,
-        "max": 68000,
-        "currency": "EUR",
-        "interval": "year"
-      },
+      "salary": null,
       "stack": [
         "react",
         "typescript",
@@ -6175,6 +5958,31 @@
     },
     "firstSeen": "2026-11-25"
   },
+  "gh:proton:5049656101": {
+    "hash": "dfea5f8bf5114d69",
+    "facts": {
+      "salary": null,
+      "stack": [
+        "react",
+        "typescript",
+        "javascript",
+        "node",
+        "python",
+        "rust",
+        "java",
+        "php",
+        "golang"
+      ],
+      "remote": null,
+      "workStyle": null,
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "severeFlags": [],
+      "extractedBy": "rules"
+    },
+    "firstSeen": "2026-11-26"
+  },
   "gh:proton:5049654101": {
     "hash": "dfea5f8bf5114d69",
     "facts": {
@@ -6201,31 +6009,6 @@
     "firstSeen": "2026-11-26"
   },
   "gh:proton:5049655101": {
-    "hash": "dfea5f8bf5114d69",
-    "facts": {
-      "salary": null,
-      "stack": [
-        "react",
-        "typescript",
-        "javascript",
-        "node",
-        "python",
-        "rust",
-        "java",
-        "php",
-        "golang"
-      ],
-      "remote": null,
-      "workStyle": null,
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-26"
-  },
-  "gh:proton:5049656101": {
     "hash": "dfea5f8bf5114d69",
     "facts": {
       "salary": null,
@@ -6522,6 +6305,37 @@
     },
     "firstSeen": "2026-11-06"
   },
+  "gh:spacex:8681166002": {
+    "hash": "9c2607a9b08393bd",
+    "facts": {
+      "salary": {
+        "min": 125000,
+        "max": 125000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "angular",
+        "javascript",
+        "python",
+        "java",
+        "c#",
+        ".net",
+        "kubernetes",
+        "docker",
+        "terraform",
+        "golang"
+      ],
+      "remote": null,
+      "rounds": 1,
+      "interviewStyles": [],
+      "redFlags": [],
+      "severeFlags": [],
+      "extractedBy": "rules"
+    },
+    "firstSeen": "2026-11-06"
+  },
   "gh:spacex:8701392002": {
     "hash": "308eec3f5dd0f185",
     "facts": {
@@ -6585,37 +6399,6 @@
       "salary": {
         "min": 135000,
         "max": 135000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "python",
-        "java",
-        "c#",
-        ".net",
-        "kubernetes",
-        "docker",
-        "terraform",
-        "golang"
-      ],
-      "remote": null,
-      "rounds": 1,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-06"
-  },
-  "gh:spacex:8681166002": {
-    "hash": "9c2607a9b08393bd",
-    "facts": {
-      "salary": {
-        "min": 125000,
-        "max": 125000,
         "currency": "USD",
         "interval": "year"
       },
@@ -7014,6 +6797,33 @@
     },
     "firstSeen": "2026-11-06"
   },
+  "gh:spacex:8934566002": {
+    "hash": "d529ab3c2964585b",
+    "facts": {
+      "salary": null,
+      "stack": [
+        "react",
+        "angular",
+        "javascript",
+        "python",
+        "java",
+        "c#",
+        ".net",
+        "kubernetes",
+        "docker",
+        "terraform",
+        "golang"
+      ],
+      "remote": null,
+      "workStyle": null,
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "severeFlags": [],
+      "extractedBy": "rules"
+    },
+    "firstSeen": "2026-11-09"
+  },
   "gh:spacex:8934563002": {
     "hash": "59673efa37ee1e5a",
     "facts": {
@@ -7039,33 +6849,6 @@
       "remote": null,
       "workStyle": null,
       "rounds": 1,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-09"
-  },
-  "gh:spacex:8934566002": {
-    "hash": "d529ab3c2964585b",
-    "facts": {
-      "salary": null,
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "python",
-        "java",
-        "c#",
-        ".net",
-        "kubernetes",
-        "docker",
-        "terraform",
-        "golang"
-      ],
-      "remote": null,
-      "workStyle": null,
-      "rounds": null,
       "interviewStyles": [],
       "redFlags": [],
       "severeFlags": [],
@@ -7178,32 +6961,6 @@
     },
     "firstSeen": "2026-11-06"
   },
-  "gh:spacex:8848609002": {
-    "hash": "6761c75422e4f5b0",
-    "facts": {
-      "salary": null,
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "python",
-        "java",
-        "c#",
-        ".net",
-        "kubernetes",
-        "docker",
-        "terraform",
-        "golang"
-      ],
-      "remote": null,
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "severeFlags": [],
-      "extractedBy": "rules"
-    },
-    "firstSeen": "2026-11-06"
-  },
   "gh:spacex:8934567002": {
     "hash": "1be1dc0a65962b1e",
     "facts": {
@@ -7255,6 +7012,32 @@
       ],
       "remote": null,
       "rounds": 1,
+      "interviewStyles": [],
+      "redFlags": [],
+      "severeFlags": [],
+      "extractedBy": "rules"
+    },
+    "firstSeen": "2026-11-06"
+  },
+  "gh:spacex:8848609002": {
+    "hash": "6761c75422e4f5b0",
+    "facts": {
+      "salary": null,
+      "stack": [
+        "react",
+        "angular",
+        "javascript",
+        "python",
+        "java",
+        "c#",
+        ".net",
+        "kubernetes",
+        "docker",
+        "terraform",
+        "golang"
+      ],
+      "remote": null,
+      "rounds": null,
       "interviewStyles": [],
       "redFlags": [],
       "severeFlags": [],
