@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T11:01:55.984Z",
-  "count": 204,
+  "updatedAt": "2026-12-11T06:50:56.631Z",
+  "count": 201,
   "jobs": [
     {
       "id": "gh:twilio:8393931",
@@ -1251,6 +1251,51 @@
       "featuredUntil": null
     },
     {
+      "id": "hn:50844602",
+      "company": "Multifactor (YC F25)",
+      "title": "Senior Software Engineer, Agent Infrastructure; Senior Full-Stack Engineer",
+      "url": "https://news.ycombinator.com/item?id=50844602",
+      "location": "ONSITE",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": "onsite",
+      "salary": {
+        "min": 160000,
+        "max": 230000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "typescript"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "hn",
+      "postedAt": "2026-12-10T21:15:19.000Z",
+      "firstSeen": "2026-12-11",
+      "reports": null,
+      "employerStated": null,
+      "slug": "multifactor-yc-f25-senior-software-engineer-agent-infrastructure-senior-full-st-sjcglm",
+      "featuredUntil": null
+    },
+    {
       "id": "gh:robinhood:8438502",
       "company": "Robinhood",
       "title": "Senior Full Stack Engineer, Credit Cards",
@@ -1359,57 +1404,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:affirm:8216747003",
-      "company": "Affirm",
-      "title": "Staff Software Engineer, Full Stack (App Experience)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8216747003",
-      "location": "Remote Canada",
-      "where": {
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 181000,
-        "max": 241000,
-        "currency": "CAD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "python",
-        "kotlin",
-        "mysql",
-        "aws",
-        "kubernetes",
-        "react native"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-12-04T11:51:09-05:00",
-      "firstSeen": "2026-12-05",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-staff-software-engineer-full-stack-app-experience-64aotf",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:affirm:8216745003",
       "company": "Affirm",
       "title": "Staff Software Engineer, Full Stack (App Experience)",
@@ -1459,6 +1453,57 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-staff-software-engineer-full-stack-app-experience-8eq0wd",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:affirm:8216747003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Full Stack (App Experience)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8216747003",
+      "location": "Remote Canada",
+      "where": {
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 181000,
+        "max": 241000,
+        "currency": "CAD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "python",
+        "kotlin",
+        "mysql",
+        "aws",
+        "kubernetes",
+        "react native"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-12-04T11:51:09-05:00",
+      "firstSeen": "2026-12-05",
+      "reports": null,
+      "employerStated": null,
+      "slug": "affirm-staff-software-engineer-full-stack-app-experience-64aotf",
       "featuredUntil": null
     },
     {
@@ -1643,54 +1688,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-software-engineer-ii-fullstack-zero-to-one-labs-9ji03f",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:affirm:8221921003",
-      "company": "Affirm",
-      "title": "Software Engineer I, Fullstack (Disputes Platform)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
-      "location": "Remote US",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 130000,
-        "max": 180000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "vue",
-        "python",
-        "kotlin"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-12-01T20:53:33-05:00",
-      "firstSeen": "2026-12-02",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-software-engineer-i-fullstack-disputes-platform-kf1grz",
       "featuredUntil": null
     },
     {
@@ -3353,6 +3350,63 @@
       "featuredUntil": null
     },
     {
+      "id": "gh:spacex:8675232002",
+      "company": "SpaceX",
+      "title": "Full Stack Engineer (Application Software)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002",
+      "location": "Palo Alto, CA",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 135000,
+        "max": 135000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "angular",
+        "javascript",
+        "python",
+        "java",
+        "c#",
+        ".net",
+        "kubernetes",
+        "docker",
+        "terraform",
+        "golang"
+      ],
+      "rounds": 1,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+0.75 fair pay",
+          "+0.25 clear salary range",
+          "+0.5 1 round",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-08-03T19:11:57-04:00",
+      "firstSeen": "2026-11-06",
+      "reports": null,
+      "employerStated": null,
+      "slug": "spacex-full-stack-engineer-application-software-m7ooid",
+      "featuredUntil": null
+    },
+    {
       "id": "gh:spacex:8681166002",
       "company": "SpaceX",
       "title": "Full Stack Engineer (Application Software)",
@@ -3464,63 +3518,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "spacex-full-stack-engineer-application-software-sa2bbm",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:spacex:8675232002",
-      "company": "SpaceX",
-      "title": "Full Stack Engineer (Application Software)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002",
-      "location": "Palo Alto, CA",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 135000,
-        "max": 135000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "python",
-        "java",
-        "c#",
-        ".net",
-        "kubernetes",
-        "docker",
-        "terraform",
-        "golang"
-      ],
-      "rounds": 1,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+0.75 fair pay",
-          "+0.25 clear salary range",
-          "+0.5 1 round",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-08-03T19:11:57-04:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "spacex-full-stack-engineer-application-software-m7ooid",
       "featuredUntil": null
     },
     {
@@ -6071,62 +6068,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:databricks:7898766002",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Fullstack",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7898766002",
-      "location": "Mountain View, California; San Francisco, California",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 166000,
-        "max": 166000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "python",
-        "java",
-        "aws",
-        "gcp",
-        "azure",
-        "kubernetes",
-        "docker",
-        "golang"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 clear salary range",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2025-03-06T17:58:22-05:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "databricks-senior-software-engineer-fullstack-e4ivwb",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:databricks:6544403002",
       "company": "Databricks",
       "title": "Senior Software Engineer - Fullstack",
@@ -6183,6 +6124,62 @@
       "reports": null,
       "employerStated": null,
       "slug": "databricks-senior-software-engineer-fullstack-0pruj0",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:databricks:7898766002",
+      "company": "Databricks",
+      "title": "Senior Software Engineer - Fullstack",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7898766002",
+      "location": "Mountain View, California; San Francisco, California",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 166000,
+        "max": 166000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "angular",
+        "javascript",
+        "python",
+        "java",
+        "aws",
+        "gcp",
+        "azure",
+        "kubernetes",
+        "docker",
+        "golang"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 clear salary range",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2025-03-06T17:58:22-05:00",
+      "firstSeen": "2026-11-06",
+      "reports": null,
+      "employerStated": null,
+      "slug": "databricks-senior-software-engineer-fullstack-e4ivwb",
       "featuredUntil": null
     },
     {
@@ -6525,54 +6522,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-software-engineer-ii-fullstack-ads-platform-04114t",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:affirm:8017340003",
-      "company": "Affirm",
-      "title": "Software Engineer I, Fullstack (Search)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8017340003",
-      "location": "Remote US",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 130000,
-        "max": 180000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "typescript",
-        "javascript",
-        "python",
-        "kotlin"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-10-15T17:31:09-04:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-software-engineer-i-fullstack-search-b8khcd",
       "featuredUntil": null
     },
     {
@@ -7476,54 +7425,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-senior-software-engineer-fullstack-international-accelerator-35e2xi",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:affirm:8196691003",
-      "company": "Affirm",
-      "title": "Software Engineer I, Fullstack (Disputes Platform)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8196691003",
-      "location": "Remote Canada",
-      "where": {
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 101000,
-        "max": 151000,
-        "currency": "CAD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "vue",
-        "python",
-        "kotlin"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 3,
-        "name": "Meh",
-        "emoji": "😐",
-        "reasons": [
-          "+0.25 okay pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-11-20T18:50:34-05:00",
-      "firstSeen": "2026-11-21",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-software-engineer-i-fullstack-disputes-platform-mspaiy",
       "featuredUntil": null
     },
     {
@@ -9102,54 +9003,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:affirm:8017342003",
-      "company": "Affirm",
-      "title": "Software Engineer I, Fullstack (Search)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8017342003",
-      "location": "Remote Canada",
-      "where": {
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 101000,
-        "max": 151000,
-        "currency": "CAD",
-        "interval": "year"
-      },
-      "stack": [
-        "typescript",
-        "javascript",
-        "python",
-        "kotlin"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 3,
-        "name": "Meh",
-        "emoji": "😐",
-        "reasons": [
-          "+0.25 okay pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-10-15T17:31:11-04:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-software-engineer-i-fullstack-search-9x13ab",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:affirm:7799329003",
       "company": "Affirm",
       "title": "Analytics Lead, Full Stack",
@@ -9627,54 +9480,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:elastic:8446123",
-      "company": "Elastic",
-      "title": "Full Stack Engineer II - Observability ",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123",
-      "location": "Greece",
-      "where": {
-        "countries": [
-          "GR"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 50900,
-        "max": 50900,
-        "currency": "EUR",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "typescript",
-        "node"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 2,
-        "name": "Bit whiffy",
-        "emoji": "🤢",
-        "reasons": [
-          "-0.5 low pay",
-          "+0.25 clear salary range",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-12-04T06:20:29-05:00",
-      "firstSeen": "2026-12-05",
-      "reports": null,
-      "employerStated": null,
-      "slug": "elastic-full-stack-engineer-ii-observability-jzmsrn",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:elastic:8446124",
       "company": "Elastic",
       "title": "Full Stack Engineer II - Observability ",
@@ -9720,6 +9525,54 @@
       "reports": null,
       "employerStated": null,
       "slug": "elastic-full-stack-engineer-ii-observability-ldkt8i",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:elastic:8446123",
+      "company": "Elastic",
+      "title": "Full Stack Engineer II - Observability ",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123",
+      "location": "Greece",
+      "where": {
+        "countries": [
+          "GR"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 50900,
+        "max": 50900,
+        "currency": "EUR",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "typescript",
+        "node"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 2,
+        "name": "Bit whiffy",
+        "emoji": "🤢",
+        "reasons": [
+          "-0.5 low pay",
+          "+0.25 clear salary range",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-12-04T06:20:29-05:00",
+      "firstSeen": "2026-12-05",
+      "reports": null,
+      "employerStated": null,
+      "slug": "elastic-full-stack-engineer-ii-observability-jzmsrn",
       "featuredUntil": null
     },
     {
@@ -9883,60 +9736,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:proton:5044428101",
-      "company": "Proton",
-      "title": "Product Engineer (Full-Stack)",
-      "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5044428101",
-      "location": "Barcelona, Spain",
-      "where": {
-        "countries": [
-          "ES"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 37000,
-        "max": 68000,
-        "currency": "EUR",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "typescript",
-        "javascript",
-        "node",
-        "python",
-        "rust",
-        "java",
-        "php",
-        "golang"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 2,
-        "name": "Bit whiffy",
-        "emoji": "🤢",
-        "reasons": [
-          "-0.5 low pay",
-          "-0.5 suspiciously wide range",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-11-23T10:31:29-05:00",
-      "firstSeen": "2026-11-25",
-      "reports": null,
-      "employerStated": null,
-      "slug": "proton-product-engineer-full-stack-2wwh2l",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:proton:5044448101",
       "company": "Proton",
       "title": "Product Engineer (Full-Stack)",
@@ -9988,6 +9787,60 @@
       "reports": null,
       "employerStated": null,
       "slug": "proton-product-engineer-full-stack-yaxo4b",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:proton:5044428101",
+      "company": "Proton",
+      "title": "Product Engineer (Full-Stack)",
+      "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5044428101",
+      "location": "Barcelona, Spain",
+      "where": {
+        "countries": [
+          "ES"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 37000,
+        "max": 68000,
+        "currency": "EUR",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "typescript",
+        "javascript",
+        "node",
+        "python",
+        "rust",
+        "java",
+        "php",
+        "golang"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 2,
+        "name": "Bit whiffy",
+        "emoji": "🤢",
+        "reasons": [
+          "-0.5 low pay",
+          "-0.5 suspiciously wide range",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-11-23T10:31:29-05:00",
+      "firstSeen": "2026-11-25",
+      "reports": null,
+      "employerStated": null,
+      "slug": "proton-product-engineer-full-stack-2wwh2l",
       "featuredUntil": null
     },
     {

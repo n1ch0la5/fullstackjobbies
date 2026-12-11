@@ -2108,6 +2108,14 @@
       "discovered": "2026-12-09",
       "nameChecked": true,
       "fails": 0
+    },
+    {
+      "ats": "ashby",
+      "slug": "navi",
+      "name": "Navi",
+      "discovered": "2026-12-11",
+      "nameChecked": true,
+      "fails": 0
     }
   ]
 }
