@@ -2116,6 +2116,14 @@
       "discovered": "2026-12-11",
       "nameChecked": true,
       "fails": 0
+    },
+    {
+      "ats": "ashby",
+      "slug": "gdi",
+      "name": "Gdi",
+      "discovered": "2026-12-12",
+      "nameChecked": true,
+      "fails": 0
     }
   ]
 }
