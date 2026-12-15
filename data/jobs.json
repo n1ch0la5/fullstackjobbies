@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T11:02:21.623Z",
-  "count": 198,
+  "updatedAt": "2026-12-15T11:01:03.478Z",
+  "count": 197,
   "jobs": [
     {
       "id": "gh:twilio:8393931",
@@ -1251,6 +1251,106 @@
       "featuredUntil": null
     },
     {
+      "id": "lv:palantir:ed33f634-71ca-47d4-89c0-9bb1eaea1878",
+      "company": "Palantir",
+      "title": "Full Stack Software Engineer - Sovereign AI Platform",
+      "url": "https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878",
+      "location": "London, United Kingdom",
+      "where": {
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": false,
+      "workStyle": "onsite",
+      "salary": {
+        "min": 145000,
+        "max": 200000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "javascript"
+      ],
+      "rounds": null,
+      "interviewStyles": [
+        "pairing"
+      ],
+      "redFlags": [
+        "fast-paced"
+      ],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.75 humane interviews",
+          "-0.5 1 red flag(s)"
+        ]
+      },
+      "source": "lever",
+      "postedAt": "2026-12-15T00:03:40.948Z",
+      "firstSeen": "2026-12-15",
+      "reports": null,
+      "employerStated": null,
+      "slug": "palantir-full-stack-software-engineer-sovereign-ai-platform-0a8qml",
+      "featuredUntil": null
+    },
+    {
+      "id": "lv:palantir:8ed92b23-7e85-4659-84fb-87229d35632c",
+      "company": "Palantir",
+      "title": "Full Stack Software Engineer - Sovereign AI Platform",
+      "url": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c",
+      "location": "New York, NY",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": false,
+      "workStyle": "onsite",
+      "salary": {
+        "min": 145000,
+        "max": 200000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "javascript"
+      ],
+      "rounds": null,
+      "interviewStyles": [
+        "pairing"
+      ],
+      "redFlags": [
+        "fast-paced"
+      ],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.75 humane interviews",
+          "-0.5 1 red flag(s)"
+        ]
+      },
+      "source": "lever",
+      "postedAt": "2026-12-14T23:59:45.134Z",
+      "firstSeen": "2026-12-15",
+      "reports": null,
+      "employerStated": null,
+      "slug": "palantir-full-stack-software-engineer-sovereign-ai-platform-8uoeye",
+      "featuredUntil": null
+    },
+    {
       "id": "hn:50844602",
       "company": "Multifactor (YC F25)",
       "title": "Senior Software Engineer, Agent Infrastructure; Senior Full-Stack Engineer",
@@ -1404,57 +1504,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:affirm:8216747003",
-      "company": "Affirm",
-      "title": "Staff Software Engineer, Full Stack (App Experience)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8216747003",
-      "location": "Remote Canada",
-      "where": {
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 181000,
-        "max": 241000,
-        "currency": "CAD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "python",
-        "kotlin",
-        "mysql",
-        "aws",
-        "kubernetes",
-        "react native"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-12-04T11:51:09-05:00",
-      "firstSeen": "2026-12-05",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-staff-software-engineer-full-stack-app-experience-64aotf",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:affirm:8216745003",
       "company": "Affirm",
       "title": "Staff Software Engineer, Full Stack (App Experience)",
@@ -1504,6 +1553,57 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-staff-software-engineer-full-stack-app-experience-8eq0wd",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:affirm:8216747003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Full Stack (App Experience)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8216747003",
+      "location": "Remote Canada",
+      "where": {
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 181000,
+        "max": 241000,
+        "currency": "CAD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "python",
+        "kotlin",
+        "mysql",
+        "aws",
+        "kubernetes",
+        "react native"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-12-04T11:51:09-05:00",
+      "firstSeen": "2026-12-05",
+      "reports": null,
+      "employerStated": null,
+      "slug": "affirm-staff-software-engineer-full-stack-app-experience-64aotf",
       "featuredUntil": null
     },
     {
@@ -2475,6 +2575,52 @@
       "featuredUntil": null
     },
     {
+      "id": "ab:openai:8ddb799f-f0c7-4df8-9665-5016a1f39da3",
+      "company": "OpenAI",
+      "title": "Full-Stack Software Engineer, Child Safety Tools & Systems (London)",
+      "url": "https://jobs.ashbyhq.com/openai/8ddb799f-f0c7-4df8-9665-5016a1f39da3",
+      "location": "London, UK",
+      "where": {
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 161000,
+        "max": 215000,
+        "currency": "GBP",
+        "interval": "year"
+      },
+      "stack": [
+        "typescript",
+        "python"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "ashby",
+      "postedAt": "2026-12-04T18:01:00.744+00:00",
+      "firstSeen": "2026-11-10",
+      "reports": null,
+      "employerStated": null,
+      "slug": "openai-full-stack-software-engineer-child-safety-tools-and-systems-06z1pj",
+      "featuredUntil": null
+    },
+    {
       "id": "gh:spacex:8934570002",
       "company": "SpaceX",
       "title": "Sr. Full Stack Engineer, Fight Software",
@@ -3236,63 +3382,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:spacex:8769729002",
-      "company": "SpaceX",
-      "title": "Full Stack Engineer, Flight Software",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8769729002?gh_jid=8769729002",
-      "location": "Hawthorne, CA",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 125000,
-        "max": 125000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "python",
-        "java",
-        "c#",
-        ".net",
-        "kubernetes",
-        "docker",
-        "terraform",
-        "golang"
-      ],
-      "rounds": 1,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+0.75 fair pay",
-          "+0.25 clear salary range",
-          "+0.5 1 round",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-09-01T12:57:33-04:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "spacex-full-stack-engineer-flight-software-5njtt6",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:spacex:8763492002",
       "company": "SpaceX",
       "title": "Full Stack Engineer, Employee Experience ",
@@ -3983,7 +4072,7 @@
       },
       "via": null,
       "remote": false,
-      "workStyle": "onsite",
+      "workStyle": "hybrid",
       "salary": {
         "min": 140000,
         "max": 210000,
@@ -3999,6 +4088,7 @@
         "python",
         "gcp",
         "kubernetes",
+        "docker",
         "golang"
       ],
       "rounds": null,
@@ -4036,7 +4126,7 @@
       },
       "via": null,
       "remote": false,
-      "workStyle": "onsite",
+      "workStyle": "hybrid",
       "salary": {
         "min": 140000,
         "max": 210000,
@@ -4052,6 +4142,7 @@
         "python",
         "gcp",
         "kubernetes",
+        "docker",
         "golang"
       ],
       "rounds": null,
@@ -4620,7 +4711,7 @@
       "company": "Langchain",
       "title": "Senior Fullstack Engineer,  AI Observability & Evals Platform ",
       "url": "https://jobs.ashbyhq.com/langchain/e6d2bc1e-e0b9-4076-be01-ef8681863c01",
-      "location": "Boston, MA",
+      "location": "Cambridge, MA",
       "where": {
         "countries": [
           "US"
@@ -4942,57 +5033,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "openai-full-stack-software-engineer-chatgpt-imagegen-7039ro",
-      "featuredUntil": null
-    },
-    {
-      "id": "ab:openai:9b1b62f5-1400-4672-910a-fda6f975f642",
-      "company": "OpenAI",
-      "title": "Full Stack Software Engineer, Education",
-      "url": "https://jobs.ashbyhq.com/openai/9b1b62f5-1400-4672-910a-fda6f975f642",
-      "location": "San Francisco",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 266000,
-        "max": 385000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "typescript",
-        "python",
-        "rust",
-        "postgres",
-        "mysql",
-        "golang"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "ashby",
-      "postedAt": "2026-04-16T20:19:34.599+00:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "openai-full-stack-software-engineer-education-d3k238",
       "featuredUntil": null
     },
     {
@@ -5443,8 +5483,8 @@
       "remote": null,
       "workStyle": null,
       "salary": {
-        "min": 243290,
-        "max": 243290,
+        "min": 248160,
+        "max": 248160,
         "currency": "USD",
         "interval": "year"
       },
@@ -5472,53 +5512,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "roblox-senior-frontend-fullstack-software-engineer-sharing-se6xhy",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:roblox:7752066",
-      "company": "Roblox",
-      "title": "Principal Fullstack/Backend Software Engineer, User Connections ",
-      "url": "https://careers.roblox.com/jobs/7752066?gh_jid=7752066",
-      "location": "San Mateo, CA, United States",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 295250,
-        "max": 295250,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "java",
-        "c#"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 clear salary range",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-03-27T15:27:22-04:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "roblox-principal-fullstack-backend-software-engineer-user-connectio-y2qudf",
       "featuredUntil": null
     },
     {
@@ -5818,65 +5811,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:databricks:5445641002",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Fullstack",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5445641002",
-      "location": "Mountain View, California; San Francisco, California",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 166000,
-        "max": 166000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "node",
-        "python",
-        "java",
-        "c#",
-        "aws",
-        "gcp",
-        "azure",
-        "kubernetes",
-        "docker",
-        "golang"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 clear salary range",
-          "-0.5 kitchen-sink stack",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2022-02-28T15:09:37-05:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "databricks-senior-software-engineer-fullstack-p12m2v",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:databricks:6544403002",
       "company": "Databricks",
       "title": "Senior Software Engineer - Fullstack",
@@ -5936,6 +5870,65 @@
       "featuredUntil": null
     },
     {
+      "id": "gh:databricks:5445641002",
+      "company": "Databricks",
+      "title": "Senior Software Engineer - Fullstack",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5445641002",
+      "location": "Mountain View, California; San Francisco, California",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 166000,
+        "max": 166000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "angular",
+        "javascript",
+        "node",
+        "python",
+        "java",
+        "c#",
+        "aws",
+        "gcp",
+        "azure",
+        "kubernetes",
+        "docker",
+        "golang"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 clear salary range",
+          "-0.5 kitchen-sink stack",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2022-02-28T15:09:37-05:00",
+      "firstSeen": "2026-11-06",
+      "reports": null,
+      "employerStated": null,
+      "slug": "databricks-senior-software-engineer-fullstack-p12m2v",
+      "featuredUntil": null
+    },
+    {
       "id": "gh:scaleai:4713608005",
       "company": "Scale AI",
       "title": "Staff Software Engineer, Full Stack - Gen AI ",
@@ -5984,57 +5977,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "scale-ai-staff-software-engineer-full-stack-gen-ai-8zex16",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:affirm:8162558003",
-      "company": "Affirm",
-      "title": "Staff Software Engineer, Fullstack (Account Management)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8162558003",
-      "location": "Remote Canada",
-      "where": {
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 181000,
-        "max": 241000,
-        "currency": "CAD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "vue",
-        "python",
-        "kotlin",
-        "mysql",
-        "aws",
-        "kubernetes"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-11-05T11:30:14-05:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-staff-software-engineer-fullstack-account-management-bol5bv",
       "featuredUntil": null
     },
     {
@@ -6087,6 +6029,57 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-staff-software-engineer-fullstack-account-management-umdbq1",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:affirm:8162558003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Fullstack (Account Management)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8162558003",
+      "location": "Remote Canada",
+      "where": {
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 181000,
+        "max": 241000,
+        "currency": "CAD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "vue",
+        "python",
+        "kotlin",
+        "mysql",
+        "aws",
+        "kubernetes"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-11-05T11:30:14-05:00",
+      "firstSeen": "2026-11-06",
+      "reports": null,
+      "employerStated": null,
+      "slug": "affirm-staff-software-engineer-fullstack-account-management-bol5bv",
       "featuredUntil": null
     },
     {
@@ -7366,53 +7359,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "verkada-full-stack-engineer-business-systems-o0kmzm",
-      "featuredUntil": null
-    },
-    {
-      "id": "ab:openai:8ddb799f-f0c7-4df8-9665-5016a1f39da3",
-      "company": "OpenAI",
-      "title": "Full-Stack Software Engineer, Child Safety Tools & Systems (London)",
-      "url": "https://jobs.ashbyhq.com/openai/8ddb799f-f0c7-4df8-9665-5016a1f39da3",
-      "location": "London, UK",
-      "where": {
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 266000,
-        "max": 445000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "typescript",
-        "python"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 3,
-        "name": "Meh",
-        "emoji": "😐",
-        "reasons": [
-          "+1.25 strong pay",
-          "-0.5 suspiciously wide range",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "ashby",
-      "postedAt": "2026-12-04T18:01:00.744+00:00",
-      "firstSeen": "2026-11-10",
-      "reports": null,
-      "employerStated": null,
-      "slug": "openai-full-stack-software-engineer-child-safety-tools-and-systems-06z1pj",
       "featuredUntil": null
     },
     {
