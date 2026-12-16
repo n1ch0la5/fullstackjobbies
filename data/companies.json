@@ -2132,6 +2132,14 @@
       "discovered": "2026-12-15",
       "nameChecked": true,
       "fails": 0
+    },
+    {
+      "ats": "ashby",
+      "slug": "newlantern",
+      "name": "Newlantern",
+      "discovered": "2026-12-16",
+      "nameChecked": true,
+      "fails": 0
     }
   ]
 }
