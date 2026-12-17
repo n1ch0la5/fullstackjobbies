@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:02:28.115Z",
+  "updatedAt": "2026-12-17T11:02:12.740Z",
   "jobs": [
     {
       "id": "gh:twilio:8393931",
@@ -116,7 +116,7 @@
       "remote": null,
       "workStyle": null,
       "salary": {
-        "min": 150000,
+        "min": 135000,
         "max": 175000,
         "currency": "USD",
         "interval": "year"
