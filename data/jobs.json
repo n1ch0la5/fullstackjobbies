@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T11:02:12.740Z",
-  "count": 199,
+  "updatedAt": "2026-12-18T11:02:26.630Z",
+  "count": 197,
   "jobs": [
     {
       "id": "gh:twilio:8393931",
@@ -1251,11 +1251,105 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:spacex:8983424002",
+      "id": "ab:openai:ee38846e-d933-4711-a406-892c3872833e",
+      "company": "OpenAI",
+      "title": "Principal Full Stack Software Engineer, ChatSRE",
+      "url": "https://jobs.ashbyhq.com/openai/ee38846e-d933-4711-a406-892c3872833e",
+      "location": "Mountain View",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 385000,
+        "max": 445000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 clear salary range",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "ashby",
+      "postedAt": "2026-12-18T00:27:09.590+00:00",
+      "firstSeen": "2026-12-18",
+      "reports": null,
+      "employerStated": null,
+      "slug": "openai-principal-full-stack-software-engineer-chatsre-lth3bm",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:airbnb:8495674",
+      "company": "Airbnb",
+      "title": "Senior Fullstack Software Engineer",
+      "url": "https://careers.airbnb.com/positions/8495674?gh_jid=8495674",
+      "location": "San Francisco, CA",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 196000,
+        "max": 196000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "typescript",
+        "javascript",
+        "java",
+        "kotlin"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 clear salary range",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-12-17T17:23:01-05:00",
+      "firstSeen": "2026-12-18",
+      "reports": null,
+      "employerStated": null,
+      "slug": "airbnb-senior-fullstack-software-engineer-c5b8xn",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:spacex:8989102002",
       "company": "SpaceX",
       "title": "Full Stack Analyst, Marketing",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8983424002?gh_jid=8983424002",
-      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8989102002?gh_jid=8989102002",
+      "location": "Austin, TX",
       "where": {
         "countries": [
           "US"
@@ -1287,11 +1381,11 @@
         ]
       },
       "source": "greenhouse",
-      "postedAt": "2026-12-16T12:47:05-05:00",
+      "postedAt": "2026-12-16T12:50:39-05:00",
       "firstSeen": "2026-12-17",
       "reports": null,
       "employerStated": null,
-      "slug": "spacex-full-stack-analyst-marketing-bt7m0u",
+      "slug": "spacex-full-stack-analyst-marketing-sgsc2x",
       "featuredUntil": null
     },
     {
@@ -1339,11 +1433,11 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:spacex:8989102002",
+      "id": "gh:spacex:8983424002",
       "company": "SpaceX",
       "title": "Full Stack Analyst, Marketing",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8989102002?gh_jid=8989102002",
-      "location": "Austin, TX",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8983424002?gh_jid=8983424002",
+      "location": "San Francisco, CA",
       "where": {
         "countries": [
           "US"
@@ -1375,11 +1469,11 @@
         ]
       },
       "source": "greenhouse",
-      "postedAt": "2026-12-16T12:50:39-05:00",
+      "postedAt": "2026-12-16T12:47:05-05:00",
       "firstSeen": "2026-12-17",
       "reports": null,
       "employerStated": null,
-      "slug": "spacex-full-stack-analyst-marketing-sgsc2x",
+      "slug": "spacex-full-stack-analyst-marketing-bt7m0u",
       "featuredUntil": null
     },
     {
@@ -1672,6 +1766,53 @@
       "reports": null,
       "employerStated": null,
       "slug": "multifactor-yc-f25-senior-software-engineer-agent-infrastructure-senior-full-st-sjcglm",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:affirm:7749753003",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (Capital Orchestration)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7749753003",
+      "location": "Remote Canada",
+      "where": {
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 128000,
+        "max": 183000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "javascript",
+        "python"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-06-02T17:43:02-04:00",
+      "firstSeen": "2026-12-10",
+      "reports": null,
+      "employerStated": null,
+      "slug": "affirm-software-engineer-ii-fullstack-capital-orchestration-pcmt2k",
       "featuredUntil": null
     },
     {
@@ -3719,63 +3860,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:spacex:8701392002",
-      "company": "SpaceX",
-      "title": "Full Stack Engineer (Application Software)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8701392002?gh_jid=8701392002",
-      "location": "Redmond, WA",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 125000,
-        "max": 125000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "python",
-        "java",
-        "c#",
-        ".net",
-        "kubernetes",
-        "docker",
-        "terraform",
-        "golang"
-      ],
-      "rounds": 1,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+0.75 fair pay",
-          "+0.25 clear salary range",
-          "+0.5 1 round",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-08-12T15:02:26-04:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "spacex-full-stack-engineer-application-software-sa2bbm",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:spacex:8681166002",
       "company": "SpaceX",
       "title": "Full Stack Engineer (Application Software)",
@@ -3830,6 +3914,63 @@
       "reports": null,
       "employerStated": null,
       "slug": "spacex-full-stack-engineer-application-software-0p3c1a",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:spacex:8701392002",
+      "company": "SpaceX",
+      "title": "Full Stack Engineer (Application Software)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8701392002?gh_jid=8701392002",
+      "location": "Redmond, WA",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 125000,
+        "max": 125000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "angular",
+        "javascript",
+        "python",
+        "java",
+        "c#",
+        ".net",
+        "kubernetes",
+        "docker",
+        "terraform",
+        "golang"
+      ],
+      "rounds": 1,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+0.75 fair pay",
+          "+0.25 clear salary range",
+          "+0.5 1 round",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-08-12T15:02:26-04:00",
+      "firstSeen": "2026-11-06",
+      "reports": null,
+      "employerStated": null,
+      "slug": "spacex-full-stack-engineer-application-software-sa2bbm",
       "featuredUntil": null
     },
     {
@@ -4364,12 +4505,11 @@
         "vue",
         "nuxt",
         "typescript",
-        "node",
         "python",
+        "django",
         "gcp",
         "kubernetes",
-        "docker",
-        "golang"
+        "docker"
       ],
       "rounds": null,
       "interviewStyles": [],
@@ -4418,12 +4558,11 @@
         "vue",
         "nuxt",
         "typescript",
-        "node",
         "python",
+        "django",
         "gcp",
         "kubernetes",
-        "docker",
-        "golang"
+        "docker"
       ],
       "rounds": null,
       "interviewStyles": [],
@@ -5939,180 +6078,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:databricks:7898766002",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Fullstack",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7898766002",
-      "location": "Mountain View, California; San Francisco, California",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 166000,
-        "max": 166000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "python",
-        "java",
-        "aws",
-        "gcp",
-        "azure",
-        "kubernetes",
-        "docker",
-        "golang"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 clear salary range",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2025-03-06T17:58:22-05:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "databricks-senior-software-engineer-fullstack-e4ivwb",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:databricks:5445641002",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Fullstack",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5445641002",
-      "location": "Mountain View, California; San Francisco, California",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 166000,
-        "max": 166000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "node",
-        "python",
-        "java",
-        "c#",
-        "aws",
-        "gcp",
-        "azure",
-        "kubernetes",
-        "docker",
-        "golang"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 clear salary range",
-          "-0.5 kitchen-sink stack",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2022-02-28T15:09:37-05:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "databricks-senior-software-engineer-fullstack-p12m2v",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:databricks:6544403002",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Fullstack",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544403002",
-      "location": "Seattle, Washington",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 157700,
-        "max": 157700,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "node",
-        "python",
-        "java",
-        "c#",
-        "aws",
-        "gcp",
-        "azure",
-        "kubernetes",
-        "docker",
-        "golang"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 clear salary range",
-          "-0.5 kitchen-sink stack",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2022-12-20T18:20:50-05:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "databricks-senior-software-engineer-fullstack-0pruj0",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:scaleai:4713608005",
       "company": "Scale AI",
       "title": "Staff Software Engineer, Full Stack - Gen AI ",
@@ -6408,10 +6373,10 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:affirm:8016866003",
+      "id": "gh:affirm:8011130003",
       "company": "Affirm",
-      "title": "Software Engineer II, Fullstack (Ads Platform)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003",
+      "title": "Analytics Lead, Full Stack",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011130003",
       "location": "Remote US",
       "where": {
         "countries": [
@@ -6424,15 +6389,13 @@
       "remote": true,
       "workStyle": "remote",
       "salary": {
-        "min": 165000,
-        "max": 225000,
+        "min": 185000,
+        "max": 245000,
         "currency": "USD",
         "interval": "year"
       },
       "stack": [
-        "react",
-        "python",
-        "kotlin"
+        "python"
       ],
       "rounds": null,
       "interviewStyles": [],
@@ -6447,11 +6410,11 @@
         ]
       },
       "source": "greenhouse",
-      "postedAt": "2026-10-09T15:25:16-04:00",
+      "postedAt": "2026-11-06T12:16:24-05:00",
       "firstSeen": "2026-11-06",
       "reports": null,
       "employerStated": null,
-      "slug": "affirm-software-engineer-ii-fullstack-ads-platform-04114t",
+      "slug": "affirm-analytics-lead-full-stack-97h5e4",
       "featuredUntil": null
     },
     {
@@ -6497,51 +6460,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-analytics-lead-full-stack-i0lx22",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:affirm:8011130003",
-      "company": "Affirm",
-      "title": "Analytics Lead, Full Stack",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011130003",
-      "location": "Remote US",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 185000,
-        "max": 245000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "python"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-11-06T12:16:24-05:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-analytics-lead-full-stack-97h5e4",
       "featuredUntil": null
     },
     {
@@ -6901,51 +6819,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:affirm:8223054003",
-      "company": "Affirm",
-      "title": "Analytics Lead, Full Stack (Merchant Pricing)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223054003",
-      "location": "Remote US",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 185000,
-        "max": 245000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [
-        "fast-paced"
-      ],
-      "rating": {
-        "level": 3,
-        "name": "Meh",
-        "emoji": "😐",
-        "reasons": [
-          "+1.25 strong pay",
-          "-0.5 1 red flag(s)"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-12-11T16:12:18-05:00",
-      "firstSeen": "2026-12-12",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-analytics-lead-full-stack-merchant-pricing-vyito0",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:affirm:8223056003",
       "company": "Affirm",
       "title": "Analytics Lead, Full Stack (Merchant Pricing)",
@@ -6988,6 +6861,51 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-analytics-lead-full-stack-merchant-pricing-5vku66",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:affirm:8223054003",
+      "company": "Affirm",
+      "title": "Analytics Lead, Full Stack (Merchant Pricing)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223054003",
+      "location": "Remote US",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 185000,
+        "max": 245000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [
+        "fast-paced"
+      ],
+      "rating": {
+        "level": 3,
+        "name": "Meh",
+        "emoji": "😐",
+        "reasons": [
+          "+1.25 strong pay",
+          "-0.5 1 red flag(s)"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-12-11T16:12:18-05:00",
+      "firstSeen": "2026-12-12",
+      "reports": null,
+      "employerStated": null,
+      "slug": "affirm-analytics-lead-full-stack-merchant-pricing-vyito0",
       "featuredUntil": null
     },
     {
@@ -8976,53 +8894,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-software-engineer-ii-fullstack-app-experience-e38who",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:affirm:8016868003",
-      "company": "Affirm",
-      "title": "Software Engineer II, Fullstack (Ads Platform)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8016868003",
-      "location": "Remote Canada",
-      "where": {
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 133000,
-        "max": 183000,
-        "currency": "CAD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "python",
-        "kotlin"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 3,
-        "name": "Meh",
-        "emoji": "😐",
-        "reasons": [
-          "+0.25 okay pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-10-09T15:25:18-04:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-software-engineer-ii-fullstack-ads-platform-ybqxqv",
       "featuredUntil": null
     },
     {
