@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T11:02:17.815Z",
-  "count": 195,
+  "updatedAt": "2026-12-20T11:02:19.222Z",
+  "count": 196,
   "jobs": [
     {
       "id": "gh:twilio:8393931",
@@ -1251,6 +1251,59 @@
       "featuredUntil": null
     },
     {
+      "id": "rok:1139237",
+      "company": "CrowdStrike",
+      "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+      "location": "Remote (US Only)",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": {
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237"
+      },
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 120000,
+        "max": 185000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "typescript",
+        "javascript",
+        "golang",
+        "kubernetes",
+        "docker",
+        "terraform"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "remoteok",
+      "postedAt": "2026-12-18T14:00:12+00:00",
+      "firstSeen": "2026-12-20",
+      "reports": null,
+      "employerStated": null,
+      "slug": "crowdstrike-full-stack-engineer-iii-infrastructure-team-remote-obb9fr",
+      "featuredUntil": null
+    },
+    {
       "id": "ab:openai:ee38846e-d933-4711-a406-892c3872833e",
       "company": "OpenAI",
       "title": "Principal Full Stack Software Engineer, ChatSRE",
@@ -1295,11 +1348,11 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:spacex:8983424002",
+      "id": "gh:spacex:8989102002",
       "company": "SpaceX",
       "title": "Full Stack Analyst, Marketing",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8983424002?gh_jid=8983424002",
-      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8989102002?gh_jid=8989102002",
+      "location": "Austin, TX",
       "where": {
         "countries": [
           "US"
@@ -1331,11 +1384,11 @@
         ]
       },
       "source": "greenhouse",
-      "postedAt": "2026-12-16T12:47:05-05:00",
+      "postedAt": "2026-12-16T12:50:39-05:00",
       "firstSeen": "2026-12-17",
       "reports": null,
       "employerStated": null,
-      "slug": "spacex-full-stack-analyst-marketing-bt7m0u",
+      "slug": "spacex-full-stack-analyst-marketing-sgsc2x",
       "featuredUntil": null
     },
     {
@@ -1383,6 +1436,50 @@
       "featuredUntil": null
     },
     {
+      "id": "gh:spacex:8983424002",
+      "company": "SpaceX",
+      "title": "Full Stack Analyst, Marketing",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8983424002?gh_jid=8983424002",
+      "location": "San Francisco, CA",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 180000,
+        "max": 250000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [],
+      "rounds": 1,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.5 1 round",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-12-16T12:47:05-05:00",
+      "firstSeen": "2026-12-17",
+      "reports": null,
+      "employerStated": null,
+      "slug": "spacex-full-stack-analyst-marketing-bt7m0u",
+      "featuredUntil": null
+    },
+    {
       "id": "gh:spacex:8989110002",
       "company": "SpaceX",
       "title": "Full Stack Analyst, Marketing",
@@ -1424,50 +1521,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "spacex-full-stack-analyst-marketing-uchhmg",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:spacex:8989102002",
-      "company": "SpaceX",
-      "title": "Full Stack Analyst, Marketing",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8989102002?gh_jid=8989102002",
-      "location": "Austin, TX",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 180000,
-        "max": 250000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [],
-      "rounds": 1,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.5 1 round",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-12-16T12:50:39-05:00",
-      "firstSeen": "2026-12-17",
-      "reports": null,
-      "employerStated": null,
-      "slug": "spacex-full-stack-analyst-marketing-sgsc2x",
       "featuredUntil": null
     },
     {
@@ -9384,60 +9437,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:proton:5044428101",
-      "company": "Proton",
-      "title": "Product Engineer (Full-Stack)",
-      "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5044428101",
-      "location": "Barcelona, Spain",
-      "where": {
-        "countries": [
-          "ES"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 37000,
-        "max": 68000,
-        "currency": "EUR",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "typescript",
-        "javascript",
-        "node",
-        "python",
-        "rust",
-        "java",
-        "php",
-        "golang"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 2,
-        "name": "Bit whiffy",
-        "emoji": "🤢",
-        "reasons": [
-          "-0.5 low pay",
-          "-0.5 suspiciously wide range",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-11-23T10:31:29-05:00",
-      "firstSeen": "2026-11-25",
-      "reports": null,
-      "employerStated": null,
-      "slug": "proton-product-engineer-full-stack-2wwh2l",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:proton:5044448101",
       "company": "Proton",
       "title": "Product Engineer (Full-Stack)",
@@ -9489,6 +9488,60 @@
       "reports": null,
       "employerStated": null,
       "slug": "proton-product-engineer-full-stack-yaxo4b",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:proton:5044428101",
+      "company": "Proton",
+      "title": "Product Engineer (Full-Stack)",
+      "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5044428101",
+      "location": "Barcelona, Spain",
+      "where": {
+        "countries": [
+          "ES"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 37000,
+        "max": 68000,
+        "currency": "EUR",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "typescript",
+        "javascript",
+        "node",
+        "python",
+        "rust",
+        "java",
+        "php",
+        "golang"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 2,
+        "name": "Bit whiffy",
+        "emoji": "🤢",
+        "reasons": [
+          "-0.5 low pay",
+          "-0.5 suspiciously wide range",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-11-23T10:31:29-05:00",
+      "firstSeen": "2026-11-25",
+      "reports": null,
+      "employerStated": null,
+      "slug": "proton-product-engineer-full-stack-2wwh2l",
       "featuredUntil": null
     },
     {
