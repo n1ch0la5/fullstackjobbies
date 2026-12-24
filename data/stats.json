@@ -1,13 +1,13 @@
 {
   "boardsTried": 240,
   "boardsFailed": 2,
-  "fetched": 19552,
-  "fullStack": 314,
-  "withSalary": 191,
+  "fetched": 19528,
+  "fullStack": 301,
+  "withSalary": 190,
   "aiCalls": 0,
   "newBoards": 0,
   "reports": 0,
   "reportedJobs": 0,
   "claimedJobs": 0,
-  "updatedAt": "2026-12-23T11:02:44.104Z"
+  "updatedAt": "2026-12-24T11:02:13.092Z"
 }
