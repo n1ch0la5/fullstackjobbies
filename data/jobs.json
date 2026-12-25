@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T11:02:13.029Z",
-  "count": 190,
+  "updatedAt": "2026-12-25T11:03:40.653Z",
+  "count": 188,
   "jobs": [
     {
       "id": "gh:twilio:8393931",
@@ -1295,6 +1295,50 @@
       "featuredUntil": null
     },
     {
+      "id": "gh:spacex:8989101002",
+      "company": "SpaceX",
+      "title": "Full Stack Analyst, Marketing",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8989101002?gh_jid=8989101002",
+      "location": "New York City, NY",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 180000,
+        "max": 250000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [],
+      "rounds": 1,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.5 1 round",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-12-16T12:47:36-05:00",
+      "firstSeen": "2026-12-17",
+      "reports": null,
+      "employerStated": null,
+      "slug": "spacex-full-stack-analyst-marketing-789wxi",
+      "featuredUntil": null
+    },
+    {
       "id": "gh:spacex:8983424002",
       "company": "SpaceX",
       "title": "Full Stack Analyst, Marketing",
@@ -1336,50 +1380,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "spacex-full-stack-analyst-marketing-bt7m0u",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:spacex:8989110002",
-      "company": "SpaceX",
-      "title": "Full Stack Analyst, Marketing",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8989110002?gh_jid=8989110002",
-      "location": "Bellevue, WA",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 180000,
-        "max": 250000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [],
-      "rounds": 1,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.5 1 round",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-12-16T12:51:18-05:00",
-      "firstSeen": "2026-12-17",
-      "reports": null,
-      "employerStated": null,
-      "slug": "spacex-full-stack-analyst-marketing-uchhmg",
       "featuredUntil": null
     },
     {
@@ -1427,11 +1427,11 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:spacex:8989101002",
+      "id": "gh:spacex:8989110002",
       "company": "SpaceX",
       "title": "Full Stack Analyst, Marketing",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8989101002?gh_jid=8989101002",
-      "location": "New York City, NY",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8989110002?gh_jid=8989110002",
+      "location": "Bellevue, WA",
       "where": {
         "countries": [
           "US"
@@ -1463,11 +1463,11 @@
         ]
       },
       "source": "greenhouse",
-      "postedAt": "2026-12-16T12:47:36-05:00",
+      "postedAt": "2026-12-16T12:51:18-05:00",
       "firstSeen": "2026-12-17",
       "reports": null,
       "employerStated": null,
-      "slug": "spacex-full-stack-analyst-marketing-789wxi",
+      "slug": "spacex-full-stack-analyst-marketing-uchhmg",
       "featuredUntil": null
     },
     {
@@ -1874,6 +1874,57 @@
       "featuredUntil": null
     },
     {
+      "id": "gh:affirm:8216747003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Full Stack (App Experience)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8216747003",
+      "location": "Remote Canada",
+      "where": {
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 181000,
+        "max": 241000,
+        "currency": "CAD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "python",
+        "kotlin",
+        "mysql",
+        "aws",
+        "kubernetes",
+        "react native"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-12-04T11:51:09-05:00",
+      "firstSeen": "2026-12-05",
+      "reports": null,
+      "employerStated": null,
+      "slug": "affirm-staff-software-engineer-full-stack-app-experience-64aotf",
+      "featuredUntil": null
+    },
+    {
       "id": "gh:affirm:8216745003",
       "company": "Affirm",
       "title": "Staff Software Engineer, Full Stack (App Experience)",
@@ -1923,57 +1974,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-staff-software-engineer-full-stack-app-experience-8eq0wd",
-      "featuredUntil": null
-    },
-    {
-      "id": "gh:affirm:8216747003",
-      "company": "Affirm",
-      "title": "Staff Software Engineer, Full Stack (App Experience)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8216747003",
-      "location": "Remote Canada",
-      "where": {
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 181000,
-        "max": 241000,
-        "currency": "CAD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "python",
-        "kotlin",
-        "mysql",
-        "aws",
-        "kubernetes",
-        "react native"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-12-04T11:51:09-05:00",
-      "firstSeen": "2026-12-05",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-staff-software-engineer-full-stack-app-experience-64aotf",
       "featuredUntil": null
     },
     {
@@ -3758,63 +3758,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:spacex:8681166002",
-      "company": "SpaceX",
-      "title": "Full Stack Engineer (Application Software)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8681166002?gh_jid=8681166002",
-      "location": "Hawthorne, CA",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 125000,
-        "max": 125000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "python",
-        "java",
-        "c#",
-        ".net",
-        "kubernetes",
-        "docker",
-        "terraform",
-        "golang"
-      ],
-      "rounds": 1,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+0.75 fair pay",
-          "+0.25 clear salary range",
-          "+0.5 1 round",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-08-04T21:35:16-04:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "spacex-full-stack-engineer-application-software-0p3c1a",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:spacex:8701392002",
       "company": "SpaceX",
       "title": "Full Stack Engineer (Application Software)",
@@ -3869,6 +3812,63 @@
       "reports": null,
       "employerStated": null,
       "slug": "spacex-full-stack-engineer-application-software-sa2bbm",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:spacex:8681166002",
+      "company": "SpaceX",
+      "title": "Full Stack Engineer (Application Software)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8681166002?gh_jid=8681166002",
+      "location": "Hawthorne, CA",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 125000,
+        "max": 125000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "angular",
+        "javascript",
+        "python",
+        "java",
+        "c#",
+        ".net",
+        "kubernetes",
+        "docker",
+        "terraform",
+        "golang"
+      ],
+      "rounds": 1,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+0.75 fair pay",
+          "+0.25 clear salary range",
+          "+0.5 1 round",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-08-04T21:35:16-04:00",
+      "firstSeen": "2026-11-06",
+      "reports": null,
+      "employerStated": null,
+      "slug": "spacex-full-stack-engineer-application-software-0p3c1a",
       "featuredUntil": null
     },
     {
@@ -6071,51 +6071,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:affirm:8011132003",
-      "company": "Affirm",
-      "title": "Analytics Lead, Full Stack",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011132003",
-      "location": "Remote Canada",
-      "where": {
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 145000,
-        "max": 205000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "python"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-11-06T12:16:19-05:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-analytics-lead-full-stack-i0lx22",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:affirm:8011130003",
       "company": "Affirm",
       "title": "Analytics Lead, Full Stack",
@@ -6158,6 +6113,51 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-analytics-lead-full-stack-97h5e4",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:affirm:8011132003",
+      "company": "Affirm",
+      "title": "Analytics Lead, Full Stack",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011132003",
+      "location": "Remote Canada",
+      "where": {
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 145000,
+        "max": 205000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "python"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-11-06T12:16:19-05:00",
+      "firstSeen": "2026-11-06",
+      "reports": null,
+      "employerStated": null,
+      "slug": "affirm-analytics-lead-full-stack-i0lx22",
       "featuredUntil": null
     },
     {
@@ -6467,59 +6467,6 @@
       "featuredUntil": null
     },
     {
-      "id": "rok:1139350",
-      "company": "CrowdStrike",
-      "title": "Full Stack Engineer II - Infrastructure Team (Remote)",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
-      "location": "Remote (US Only)",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": {
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350"
-      },
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 100000,
-        "max": 150000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "typescript",
-        "javascript",
-        "golang",
-        "kubernetes",
-        "docker",
-        "terraform"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 3,
-        "name": "Meh",
-        "emoji": "😐",
-        "reasons": [
-          "+0.75 fair pay",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "remoteok",
-      "postedAt": "2026-12-21T02:20:09+00:00",
-      "firstSeen": "2026-12-22",
-      "reports": null,
-      "employerStated": null,
-      "slug": "crowdstrike-full-stack-engineer-ii-infrastructure-team-remote-ujj5mv",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:elastic:8314141",
       "company": "Elastic",
       "title": "Senior Full Stack Engineer - Observability APM UI",
@@ -6570,51 +6517,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:affirm:8223054003",
-      "company": "Affirm",
-      "title": "Analytics Lead, Full Stack (Merchant Pricing)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223054003",
-      "location": "Remote US",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 185000,
-        "max": 245000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [
-        "fast-paced"
-      ],
-      "rating": {
-        "level": 3,
-        "name": "Meh",
-        "emoji": "😐",
-        "reasons": [
-          "+1.25 strong pay",
-          "-0.5 1 red flag(s)"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-12-11T16:12:18-05:00",
-      "firstSeen": "2026-12-12",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-analytics-lead-full-stack-merchant-pricing-vyito0",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:affirm:8223056003",
       "company": "Affirm",
       "title": "Analytics Lead, Full Stack (Merchant Pricing)",
@@ -6657,6 +6559,51 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-analytics-lead-full-stack-merchant-pricing-5vku66",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:affirm:8223054003",
+      "company": "Affirm",
+      "title": "Analytics Lead, Full Stack (Merchant Pricing)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223054003",
+      "location": "Remote US",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 185000,
+        "max": 245000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [
+        "fast-paced"
+      ],
+      "rating": {
+        "level": 3,
+        "name": "Meh",
+        "emoji": "😐",
+        "reasons": [
+          "+1.25 strong pay",
+          "-0.5 1 red flag(s)"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-12-11T16:12:18-05:00",
+      "firstSeen": "2026-12-12",
+      "reports": null,
+      "employerStated": null,
+      "slug": "affirm-analytics-lead-full-stack-merchant-pricing-vyito0",
       "featuredUntil": null
     },
     {
@@ -6856,58 +6803,6 @@
       "reports": null,
       "employerStated": null,
       "slug": "fortech-full-stack-software-developer-yb8p4r",
-      "featuredUntil": null
-    },
-    {
-      "id": "hn:50732742",
-      "company": "https://huq.io/",
-      "title": "Senior Full Stack Engineer",
-      "url": "https://news.ycombinator.com/item?id=50732742",
-      "location": "",
-      "where": {
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 80000,
-        "max": 80000,
-        "currency": "GBP",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "next.js",
-        "typescript",
-        "python",
-        "fastapi",
-        "graphql",
-        "gcp"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 3,
-        "name": "Meh",
-        "emoji": "😐",
-        "reasons": [
-          "+0.25 okay pay",
-          "+0.25 clear salary range",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "hn",
-      "postedAt": "2026-12-02T17:53:03.000Z",
-      "firstSeen": "2026-12-03",
-      "reports": null,
-      "employerStated": null,
-      "slug": "https-huq-io-senior-full-stack-engineer-b97qed",
       "featuredUntil": null
     },
     {
@@ -8600,53 +8495,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:affirm:8003170003",
-      "company": "Affirm",
-      "title": "Analytics Lead, Full Stack",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8003170003",
-      "location": "Remote Canada",
-      "where": {
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 145000,
-        "max": 205000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "python"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [
-        "fast-paced"
-      ],
-      "rating": {
-        "level": 3,
-        "name": "Meh",
-        "emoji": "😐",
-        "reasons": [
-          "+1.25 strong pay",
-          "-0.5 1 red flag(s)"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-09-23T04:34:42-04:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-analytics-lead-full-stack-pa8df7",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:affirm:7799329003",
       "company": "Affirm",
       "title": "Analytics Lead, Full Stack",
@@ -8691,6 +8539,53 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-analytics-lead-full-stack-iuf462",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:affirm:8003170003",
+      "company": "Affirm",
+      "title": "Analytics Lead, Full Stack",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8003170003",
+      "location": "Remote Canada",
+      "where": {
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 145000,
+        "max": 205000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "python"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [
+        "fast-paced"
+      ],
+      "rating": {
+        "level": 3,
+        "name": "Meh",
+        "emoji": "😐",
+        "reasons": [
+          "+1.25 strong pay",
+          "-0.5 1 red flag(s)"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-09-23T04:34:42-04:00",
+      "firstSeen": "2026-11-06",
+      "reports": null,
+      "employerStated": null,
+      "slug": "affirm-analytics-lead-full-stack-pa8df7",
       "featuredUntil": null
     },
     {
@@ -9139,60 +9034,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:proton:5044428101",
-      "company": "Proton",
-      "title": "Product Engineer (Full-Stack)",
-      "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5044428101",
-      "location": "Barcelona, Spain",
-      "where": {
-        "countries": [
-          "ES"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 37000,
-        "max": 68000,
-        "currency": "EUR",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "typescript",
-        "javascript",
-        "node",
-        "python",
-        "rust",
-        "java",
-        "php",
-        "golang"
-      ],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 2,
-        "name": "Bit whiffy",
-        "emoji": "🤢",
-        "reasons": [
-          "-0.5 low pay",
-          "-0.5 suspiciously wide range",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-11-23T10:31:29-05:00",
-      "firstSeen": "2026-11-25",
-      "reports": null,
-      "employerStated": null,
-      "slug": "proton-product-engineer-full-stack-2wwh2l",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:proton:5044448101",
       "company": "Proton",
       "title": "Product Engineer (Full-Stack)",
@@ -9244,6 +9085,60 @@
       "reports": null,
       "employerStated": null,
       "slug": "proton-product-engineer-full-stack-yaxo4b",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:proton:5044428101",
+      "company": "Proton",
+      "title": "Product Engineer (Full-Stack)",
+      "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5044428101",
+      "location": "Barcelona, Spain",
+      "where": {
+        "countries": [
+          "ES"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 37000,
+        "max": 68000,
+        "currency": "EUR",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "typescript",
+        "javascript",
+        "node",
+        "python",
+        "rust",
+        "java",
+        "php",
+        "golang"
+      ],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 2,
+        "name": "Bit whiffy",
+        "emoji": "🤢",
+        "reasons": [
+          "-0.5 low pay",
+          "-0.5 suspiciously wide range",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-11-23T10:31:29-05:00",
+      "firstSeen": "2026-11-25",
+      "reports": null,
+      "employerStated": null,
+      "slug": "proton-product-engineer-full-stack-2wwh2l",
       "featuredUntil": null
     },
     {

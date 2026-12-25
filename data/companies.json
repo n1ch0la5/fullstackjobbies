@@ -167,7 +167,7 @@
       "slug": "creditgenie",
       "name": "Credit Genie",
       "discovered": "2026-11-06",
-      "fails": 0,
+      "fails": 1,
       "nameChecked": true
     },
     {
@@ -954,8 +954,9 @@
       "slug": "modash",
       "name": "Modash",
       "discovered": "2026-11-06",
-      "fails": 2,
-      "nameChecked": true
+      "fails": 3,
+      "nameChecked": true,
+      "disabled": true
     },
     {
       "ats": "recruitee",
