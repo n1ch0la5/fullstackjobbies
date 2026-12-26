@@ -1,7 +1,7 @@
 {
-  "boardsTried": 239,
-  "boardsFailed": 2,
-  "fetched": 19472,
+  "boardsTried": 238,
+  "boardsFailed": 1,
+  "fetched": 19471,
   "fullStack": 296,
   "withSalary": 188,
   "aiCalls": 0,
@@ -9,5 +9,5 @@
   "reports": 0,
   "reportedJobs": 0,
   "claimedJobs": 0,
-  "updatedAt": "2026-12-25T11:03:40.659Z"
+  "updatedAt": "2026-12-26T11:03:24.880Z"
 }
