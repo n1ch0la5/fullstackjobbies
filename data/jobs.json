@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T11:02:36.304Z",
-  "count": 184,
+  "updatedAt": "2026-12-30T11:02:54.074Z",
+  "count": 185,
   "jobs": [
     {
       "id": "gh:twilio:8393931",
@@ -1251,6 +1251,58 @@
       "featuredUntil": null
     },
     {
+      "id": "gh:spacex:9002662002",
+      "company": "SpaceX",
+      "title": "Sr. Full Stack Software Engineer (CI/CD)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/9002662002?gh_jid=9002662002",
+      "location": "Hawthorne, CA",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 185000,
+        "max": 265000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "angular",
+        "typescript",
+        "javascript",
+        "python",
+        "kubernetes",
+        "docker"
+      ],
+      "rounds": 1,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.5 1 round",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-12-29T14:25:42-05:00",
+      "firstSeen": "2026-12-30",
+      "reports": null,
+      "employerStated": null,
+      "slug": "spacex-sr-full-stack-software-engineer-ci-cd-setyk3",
+      "featuredUntil": null
+    },
+    {
       "id": "ab:openai:ee38846e-d933-4711-a406-892c3872833e",
       "company": "OpenAI",
       "title": "Principal Full Stack Software Engineer, ChatSRE",
@@ -1383,50 +1435,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:spacex:8989101002",
-      "company": "SpaceX",
-      "title": "Full Stack Analyst, Marketing",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8989101002?gh_jid=8989101002",
-      "location": "New York City, NY",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 180000,
-        "max": 250000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [],
-      "rounds": 1,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+1.25 strong pay",
-          "+0.5 1 round",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-12-16T12:47:36-05:00",
-      "firstSeen": "2026-12-17",
-      "reports": null,
-      "employerStated": null,
-      "slug": "spacex-full-stack-analyst-marketing-789wxi",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:spacex:8989110002",
       "company": "SpaceX",
       "title": "Full Stack Analyst, Marketing",
@@ -1468,6 +1476,50 @@
       "reports": null,
       "employerStated": null,
       "slug": "spacex-full-stack-analyst-marketing-uchhmg",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:spacex:8989101002",
+      "company": "SpaceX",
+      "title": "Full Stack Analyst, Marketing",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8989101002?gh_jid=8989101002",
+      "location": "New York City, NY",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 180000,
+        "max": 250000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [],
+      "rounds": 1,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+1.25 strong pay",
+          "+0.5 1 round",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-12-16T12:47:36-05:00",
+      "firstSeen": "2026-12-17",
+      "reports": null,
+      "employerStated": null,
+      "slug": "spacex-full-stack-analyst-marketing-789wxi",
       "featuredUntil": null
     },
     {
@@ -3815,63 +3867,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:spacex:8675232002",
-      "company": "SpaceX",
-      "title": "Full Stack Engineer (Application Software)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002",
-      "location": "Palo Alto, CA",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": null,
-      "workStyle": null,
-      "salary": {
-        "min": 135000,
-        "max": 135000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [
-        "react",
-        "angular",
-        "javascript",
-        "python",
-        "java",
-        "c#",
-        ".net",
-        "kubernetes",
-        "docker",
-        "terraform",
-        "golang"
-      ],
-      "rounds": 1,
-      "interviewStyles": [],
-      "redFlags": [],
-      "rating": {
-        "level": 4,
-        "name": "Solid",
-        "emoji": "💯",
-        "reasons": [
-          "+0.75 fair pay",
-          "+0.25 clear salary range",
-          "+0.5 1 round",
-          "+0.25 no red flags"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-08-03T19:11:57-04:00",
-      "firstSeen": "2026-11-06",
-      "reports": null,
-      "employerStated": null,
-      "slug": "spacex-full-stack-engineer-application-software-m7ooid",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:spacex:8681166002",
       "company": "SpaceX",
       "title": "Full Stack Engineer (Application Software)",
@@ -3926,6 +3921,63 @@
       "reports": null,
       "employerStated": null,
       "slug": "spacex-full-stack-engineer-application-software-0p3c1a",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:spacex:8675232002",
+      "company": "SpaceX",
+      "title": "Full Stack Engineer (Application Software)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002",
+      "location": "Palo Alto, CA",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": null,
+      "workStyle": null,
+      "salary": {
+        "min": 135000,
+        "max": 135000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [
+        "react",
+        "angular",
+        "javascript",
+        "python",
+        "java",
+        "c#",
+        ".net",
+        "kubernetes",
+        "docker",
+        "terraform",
+        "golang"
+      ],
+      "rounds": 1,
+      "interviewStyles": [],
+      "redFlags": [],
+      "rating": {
+        "level": 4,
+        "name": "Solid",
+        "emoji": "💯",
+        "reasons": [
+          "+0.75 fair pay",
+          "+0.25 clear salary range",
+          "+0.5 1 round",
+          "+0.25 no red flags"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-08-03T19:11:57-04:00",
+      "firstSeen": "2026-11-06",
+      "reports": null,
+      "employerStated": null,
+      "slug": "spacex-full-stack-engineer-application-software-m7ooid",
       "featuredUntil": null
     },
     {
@@ -6468,51 +6520,6 @@
       "featuredUntil": null
     },
     {
-      "id": "gh:affirm:8223054003",
-      "company": "Affirm",
-      "title": "Analytics Lead, Full Stack (Merchant Pricing)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223054003",
-      "location": "Remote US",
-      "where": {
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "anywhere": false
-      },
-      "via": null,
-      "remote": true,
-      "workStyle": "remote",
-      "salary": {
-        "min": 185000,
-        "max": 245000,
-        "currency": "USD",
-        "interval": "year"
-      },
-      "stack": [],
-      "rounds": null,
-      "interviewStyles": [],
-      "redFlags": [
-        "fast-paced"
-      ],
-      "rating": {
-        "level": 3,
-        "name": "Meh",
-        "emoji": "😐",
-        "reasons": [
-          "+1.25 strong pay",
-          "-0.5 1 red flag(s)"
-        ]
-      },
-      "source": "greenhouse",
-      "postedAt": "2026-12-11T16:12:18-05:00",
-      "firstSeen": "2026-12-12",
-      "reports": null,
-      "employerStated": null,
-      "slug": "affirm-analytics-lead-full-stack-merchant-pricing-vyito0",
-      "featuredUntil": null
-    },
-    {
       "id": "gh:affirm:8223056003",
       "company": "Affirm",
       "title": "Analytics Lead, Full Stack (Merchant Pricing)",
@@ -6555,6 +6562,51 @@
       "reports": null,
       "employerStated": null,
       "slug": "affirm-analytics-lead-full-stack-merchant-pricing-5vku66",
+      "featuredUntil": null
+    },
+    {
+      "id": "gh:affirm:8223054003",
+      "company": "Affirm",
+      "title": "Analytics Lead, Full Stack (Merchant Pricing)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223054003",
+      "location": "Remote US",
+      "where": {
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "anywhere": false
+      },
+      "via": null,
+      "remote": true,
+      "workStyle": "remote",
+      "salary": {
+        "min": 185000,
+        "max": 245000,
+        "currency": "USD",
+        "interval": "year"
+      },
+      "stack": [],
+      "rounds": null,
+      "interviewStyles": [],
+      "redFlags": [
+        "fast-paced"
+      ],
+      "rating": {
+        "level": 3,
+        "name": "Meh",
+        "emoji": "😐",
+        "reasons": [
+          "+1.25 strong pay",
+          "-0.5 1 red flag(s)"
+        ]
+      },
+      "source": "greenhouse",
+      "postedAt": "2026-12-11T16:12:18-05:00",
+      "firstSeen": "2026-12-12",
+      "reports": null,
+      "employerStated": null,
+      "slug": "affirm-analytics-lead-full-stack-merchant-pricing-vyito0",
       "featuredUntil": null
     },
     {
