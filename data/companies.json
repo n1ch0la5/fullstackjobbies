@@ -1365,8 +1365,9 @@
       "slug": "langfuse",
       "name": "Langfuse",
       "discovered": "2026-11-06",
-      "fails": 2,
-      "nameChecked": true
+      "fails": 3,
+      "nameChecked": true,
+      "disabled": true
     },
     {
       "ats": "ashby",
